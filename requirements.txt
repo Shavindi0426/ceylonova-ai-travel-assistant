@@ -1,26 +1,34 @@
 
-# API framework
+# ==========================================
+# API FRAMEWORK
+# ==========================================
 fastapi
 uvicorn[standard]
 
-# RAG and document processing
+# ==========================================
+# RAG AND DOCUMENT PROCESSING
+# ==========================================
 pypdf
 sentence-transformers
 chromadb
 langchain-text-splitters
 rank-bm25
 
-# Database
+# ==========================================
+# DATABASE
+# ==========================================
 sqlalchemy
 psycopg[binary]
 
-# Authentication
+# ==========================================
+# AUTHENTICATION
+# ==========================================
 pwdlib[argon2]
 PyJWT
-
-# Configuration and validation
-python-dotenv
 email-validator
 
+# ==========================================
+# CONFIGURATION AND AI
+# ==========================================
+python-dotenv
 google-genai
-rank-bm25
