@@ -1,20 +1,16 @@
-pypdf
-sentence-transformers
-chromadb
-langchain-text-splitters
 
-
-
-pypdf
-sentence-transformers
-chromadb
-langchain-text-splitters
-
-# FastAPI
+# API framework
 fastapi
-uvicorn
+uvicorn[standard]
 
-# PostgreSQL
+# RAG and document processing
+pypdf
+sentence-transformers
+chromadb
+langchain-text-splitters
+rank-bm25
+
+# Database
 sqlalchemy
 psycopg[binary]
 
