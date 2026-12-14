@@ -1,0 +1,22 @@
+
+{
+  "schema_version": "1.0",
+  "province": "Central Province",
+  "images": [
+    {
+      "image_id": "central_province_banner_001",
+      "title": "Central Province - Sri Lanka",
+      "province": "Central Province",
+      "district": null,
+      "image_type": "ai_illustration",
+      "category": "province_banner",
+      "image_path": "frontend/src/assets/destinations/central/ai-illustrations/central-province-banner.png",
+      "caption": "A colourful artistic representation of Kandy, Matale and Nuwara Eliya.",
+      "alt_text": "Illustrated Central Province landscape featuring cultural heritage, Sigiriya-inspired scenery and tea plantations.",
+      "source": "OpenAI Image Generation",
+      "photographer": null,
+      "license": "AI-generated",
+      "attribution_required": false
+    }
+  ]
+}

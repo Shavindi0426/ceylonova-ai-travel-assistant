@@ -1,0 +1,133 @@
+============================================================
+5. IMAGE ASSET PLAN
+============================================================
+
+Images should be stored separately from the text knowledge base. ChromaDB should index text and metadata; the React frontend should display the matching image using an image path or URL stored in a destination metadata file.
+
+Recommended project structure:
+
+documents/
+  provincial_tourism/
+    central_province.txt
+    central_province_sources.txt
+
+assets/
+  destinations/
+    central/
+      kandy/
+      matale/
+      nuwara_eliya/
+
+data/
+  destination_images.json
+
+Recommended image metadata fields:
+- destination_id
+- destination_name
+- province
+- district
+- category
+- image_path
+- image_caption
+- alt_text
+- image_source_page
+- photographer
+- licence
+- attribution_required
+
+Image rules:
+- Use photographs that genuinely depict the named destination.
+- Prefer official tourism/government images or Wikimedia Commons files with a clearly stated reuse licence.
+- Check each image's individual licence and attribution requirements before using it in a public website or report.
+- Do not assume that an image is free to reuse merely because it appears in Google Images or a tourism webpage.
+- Keep an attribution record for every downloaded image.
+- Use descriptive filenames, for example: kandy_temple_of_tooth.jpg, matale_sigiriya_rock.jpg, nuwara_eliya_horton_plains.jpg.
+- Provide meaningful alt text for accessibility.
+- Do not insert image binaries into text chunks sent to ChromaDB.
+
+============================================================
+6. SUGGESTED RAG TEST QUESTIONS
+============================================================
+
+Province-level:
+1. What are the main tourist attractions in Central Province?
+2. Which districts make up Central Province?
+3. Which Central Province destinations are suitable for nature lovers?
+4. Where can visitors experience Sri Lanka's cultural and religious heritage in Central Province?
+5. Which districts in Central Province have major hiking destinations?
+
+Kandy District:
+6. What can visitors see around Kandy Lake?
+7. What is the cultural importance of the Temple of the Sacred Tooth Relic?
+8. Which historic temples can visitors explore in Kandy District?
+9. Where can visitors go hiking near Kandy?
+
+Matale District:
+10. Which UNESCO World Heritage attractions are in Matale District?
+11. What can visitors explore around Riverston and Pitawala Pathana?
+12. Which waterfalls and reservoirs are listed in Matale District?
+
+Nuwara Eliya District:
+13. What are the main attractions in Nuwara Eliya District?
+14. What can visitors see at Hakgala Botanic Gardens?
+15. What activities are available around Gregory Lake?
+16. Which waterfalls can visitors explore in Nuwara Eliya District?
+
+============================================================
+7. RETRIEVAL AND ANSWERING RULES
+============================================================
+
+- Always identify whether the question refers to the province, a district, a town or a named attraction.
+- If the user asks for Central Province, include relevant attractions from all three districts.
+- If the user asks for one district, do not mix in attractions from another district without clearly labelling them as nearby.
+- For attractions spanning district boundaries, state that geographic qualification clearly.
+- Distinguish cultural or religious beliefs and folklore from verified historical facts.
+- Do not invent opening hours, ticket prices, travel times, transport availability or access permissions.
+- If a fact is not present in the retrieved sources, say that the available sources do not provide it.
+- If sources conflict, report the discrepancy and identify the sources.
+- Use destination metadata to associate retrieved text with the correct image in the frontend.
+
+============================================================
+8. OFFICIAL AND PRIMARY SOURCES
+============================================================
+
+[S1] Central Province Tourism Department - Kandy District
+https://tourism.cp.gov.lk/en/kandy-district-destinations
+
+[S2] Central Province Tourism Department - Matale District
+https://tourism.cp.gov.lk/en/matale-district-destinations
+
+[S3] Central Province Tourism Department - Nuwara Eliya District
+https://tourism.cp.gov.lk/en/nuwara-eliya-district-destinations
+
+[S4] Central Province Tourism Department - Destinations directory
+https://tourism.cp.gov.lk/en/destinations
+
+[S5] Central Province Tourism Department - Destinations directory, page 1
+https://tourism.cp.gov.lk/en/destinations?page=1
+
+[S6] Central Province Tourism Department - Destinations directory, page 3
+https://tourism.cp.gov.lk/en/destinations?page=3
+
+[S7] Sri Lanka Tourism - Kandy
+https://www.srilanka.travel/places/kandy
+
+[S8] Sri Lanka Tourism - Top Provinces
+https://www.srilanka.travel/top-provinces
+
+[S9] Sri Lanka Tourism Development Authority - Tourist Attractions
+https://www.sltda.gov.lk/en/tourist-attractions
+
+[S10] Nuwara Eliya District Secretariat - Tourism Explorer
+https://www.nuwaraeliyadist.lk/en/places
+
+[S11] Department of National Botanic Gardens - Hakgala Botanic Gardens
+https://botanicgardens.gov.lk/service/botanic-gardens-hakgala/
+
+[S12] Sri Lanka Tourism - Horton Plains
+https://www.srilanka.travel/places/horton-plains
+
+[S13] Sri Lanka Tourism Development Authority - Sri Lanka Visitor Management Final Report, December 2025
+https://sltda.gov.lk/storage/common_media/Final%20Report%20VM%20Sri%20Lanka%20-%20Final%20Dec%202025%20-%20Vol%201.pdf
+
+END OF DOCUMENT

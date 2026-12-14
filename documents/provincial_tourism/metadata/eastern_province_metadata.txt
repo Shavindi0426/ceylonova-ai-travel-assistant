@@ -1,0 +1,103 @@
+## 6. Destination Image Asset Mapping
+
+The following Ceylonova destination assets are AI-generated illustrations. They are visual representations for the interface and must not be presented as authentic photographs or documentary evidence of exact site details.
+
+### Eastern Province banner
+- `eastern-province-banner.png`
+- Suggested folder: `frontend/src/assets/destinations/eastern/`
+
+### Trincomalee District
+- `nilaveli-beach.png`
+- `pigeon-island-national-park.png`
+- `koneswaram-temple.png`
+- `marble-beach.png`
+- `fort-frederick.png`
+
+Suggested folder:
+`frontend/src/assets/destinations/eastern/trincomalee/`
+
+### Batticaloa District
+- `pasikudah-beach.png`
+- `batticaloa-lagoon.png`
+- `batticaloa-fort.png`
+
+Suggested folder:
+`frontend/src/assets/destinations/eastern/batticaloa/`
+
+### Ampara District
+- `arugam-bay.png`
+- `kumana-national-park.png`
+- `muhudu-maha-viharaya.png`
+- `deegavapi-raja-maha-vihara.png`
+- `lahugala-national-park.png`
+
+Suggested folder:
+`frontend/src/assets/destinations/eastern/ampara/`
+
+## 7. Suggested RAG Evaluation Questions
+
+### Province-level
+1. Which three districts make up Eastern Province?
+2. What types of tourism experiences are available in Eastern Province?
+3. Which attractions in this document are beaches?
+4. Which destinations in the document are national parks?
+5. Which attractions are associated with religious or colonial-era heritage?
+
+### Trincomalee
+6. Where is Nilaveli Beach, and what marine activity is associated with it?
+7. What can visitors do at Pigeon Island National Park?
+8. Where is Koneswaram Temple situated?
+9. What is the historical significance of Fort Frederick?
+10. What visitor precautions should be considered before visiting Marble Beach?
+
+### Batticaloa
+11. What is Pasikudah Beach known for?
+12. What natural features and activities are associated with Batticaloa Lagoon?
+13. Why is Batticaloa Fort also called the Dutch Fort?
+14. What responsible visitor practices should be followed around the lagoon?
+
+### Ampara
+15. What is Arugam Bay particularly known for?
+16. What wildlife and habitats are associated with Kumana National Park?
+17. Where is Muhudu Maha Viharaya located, and what kind of site is it?
+18. What is Deegavapi Raja Maha Vihara known for?
+19. What wildlife is Lahugala National Park known for?
+20. What safety precautions should visitors follow during wildlife or surfing activities?
+
+## 8. Answering Rules for the Tourism Assistant
+
+- Use retrieved source context as the primary basis for answers.
+- Clearly distinguish the three districts and do not assign attractions to the wrong district.
+- Do not invent admission prices, opening hours, boat schedules, surf conditions, park fees, wildlife sightings, travel times or current access arrangements.
+- For marine activities, advise visitors to check sea conditions and follow authorised operator or park guidance.
+- For national parks, emphasise responsible wildlife viewing and current park rules.
+- For religious and archaeological sites, provide respectful visitor guidance.
+- Do not imply AI-generated illustrations are actual photographs.
+- If requested information is absent from retrieved context, say that the available information does not specify it.
+
+## 9. Sources and Further Verification
+
+The following sources support the destination overview and selected attraction descriptions. Check official or local sources for current visitor information before making operational claims.
+
+1. Sri Lanka Tourism – Trincomalee Port and nearby attractions:
+   https://www.srilanka.travel/ArrivebyaCruise/trinco-port.php
+
+2. Sri Lanka Tourism Development Authority – Tourist Attractions:
+   https://www.sltda.gov.lk/en/tourist-attractions
+
+3. Batticaloa Municipal Council – Batticaloa Tourism:
+   https://batticaloa.mc.gov.lk/tourism/
+
+4. Welcome to Batticaloa – Visits and Activities:
+   https://welcometobatticaloa.com/visits-activities/
+
+5. Sri Lanka Army – Tourist Guide Book, places to visit in Ampara:
+   https://alt.army.lk/sfhqeast/sites/all/themes/bootstrap/common/images/Tourist-Guid-Book.pdf
+
+6. Parliament of Sri Lanka – Trincomalee District Annual Performance Report 2023:
+   https://www.parliament.lk/uploads/documents/paperspresented/1719218638039838.pdf
+
+7. Urban Development Authority – Batticaloa Development Plan, environmental and lagoon context:
+   https://www.uda.gov.lk/attachments/devplan_detailed/Development%20Plans%202019-2030/Batticaloa/Batticaloav1.pdf
+
+**Data quality note:** This document is a starting knowledge source for retrieval and chatbot testing. Confirm current weather, sea conditions, marine park access, wildlife park access, opening hours, fees, road conditions and safety advisories from official or local sources at the time of travel.

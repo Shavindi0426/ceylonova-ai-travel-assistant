@@ -1,0 +1,184 @@
+# Northern Province Tourism Knowledge Document
+## Sri Lanka – Selected Destinations in Jaffna, Mannar, Mullaitivu and Vavuniya Districts
+
+**Purpose:** A curated destination knowledge source for the Ceylonova Sri Lanka tourism assistant. Kilinochchi District is intentionally excluded from this selected destination collection.
+
+## 1. Province Overview
+
+Northern Province has five administrative districts: Jaffna, Kilinochchi, Mannar, Mullaitivu and Vavuniya. This project covers four selected districts:
+
+- **Jaffna:** Nallur Kandaswamy Temple, Jaffna Fort, Jaffna Public Library, Casuarina Beach and Keerimalai Springs.
+- **Mannar:** Mannar Fort and Mannar Baobab Tree.
+- **Mullaitivu:** Nanthikadal Lagoon, Mullaitivu Beach and Kokkilai Sanctuary.
+- **Vavuniya:** Madukanda Vihara and Vavuniya Archaeological Museum.
+
+The province offers Hindu and Buddhist religious heritage, colonial-era fortifications, cultural institutions, beaches, lagoons and wetland habitats.
+
+## 2. Jaffna District
+
+Jaffna District is known for Tamil cultural heritage, Hindu temples, historic sites and coastal landscapes.
+
+### Nallur Kandaswamy Temple
+A major Hindu temple dedicated to Lord Murugan, known for its Dravidian-style architecture and ornate gopuram. It is an important religious and cultural centre and is associated with the annual Nallur Festival.
+
+**Visitor guidance:** Dress modestly, remove footwear where required, respect worshippers and ceremonies, and follow temple rules on photography and access. Check festival dates before visiting.
+
+### Jaffna Fort
+A historic coastal fortification originally built by the Portuguese and later expanded and modified by the Dutch. Its defensive walls and bastions reflect the colonial history and strategic importance of the Jaffna Peninsula.
+
+**Visitor guidance:** Stay in permitted areas, take care on uneven surfaces, do not damage historic masonry, and check current access arrangements.
+
+### Jaffna Public Library
+A prominent cultural and educational landmark. The library is recognised for its architectural presence and importance to the intellectual and cultural life of the region. Its history includes the destruction of the original library building in 1981 and its subsequent rebuilding.
+
+**Visitor guidance:** Respect the library as a working institution, keep noise low, follow staff instructions, and confirm visitor access and photography rules.
+
+### Casuarina Beach
+A coastal destination on the Jaffna Peninsula known for its sandy shoreline and casuarina trees. Visitors come for beach scenery and coastal recreation.
+
+**Visitor guidance:** Check sea and weather conditions before swimming, use caution where lifeguard services may be limited, protect coastal vegetation and do not litter.
+
+### Keerimalai Springs
+A well-known bathing and pilgrimage site near the northern coast of the Jaffna Peninsula. The freshwater springs are close to the sea and are traditionally associated with religious and cultural beliefs.
+
+**Visitor guidance:** Respect the site's cultural significance, follow local bathing customs, keep the area clean and check current access and facility conditions.
+
+## 3. Mannar District
+
+Mannar is known for coastal environments, island landscapes, historic fortifications and distinctive baobab trees.
+
+### Mannar Fort
+A historic fortification on Mannar Island, built by the Portuguese in the sixteenth century and later controlled by the Dutch and British. Its stone walls and defensive layout reflect the island's colonial-era strategic role.
+
+**Visitor guidance:** Do not damage or remove masonry, take care around deteriorated sections, and check current access arrangements.
+
+### Mannar Baobab Tree
+A notable tree landmark on Mannar Island. Baobabs are not native to Sri Lanka; the species is associated with Africa and is believed to have been introduced through historical Indian Ocean trade and travel. The tree is recognised for its large, distinctive trunk.
+
+**Visitor guidance:** Do not damage, carve, climb or attach objects to the tree. Keep the surrounding area clean. Treat claims about its exact age or origin cautiously unless supported by reliable sources.
+
+## 4. Mullaitivu District
+
+Mullaitivu includes coastal and lagoon environments, wetlands and natural habitats.
+
+### Nanthikadal Lagoon
+A coastal lagoon in Mullaitivu District with shallow-water and surrounding wetland habitats. The lagoon and its surroundings support aquatic life and birdlife and are also part of a historically sensitive landscape.
+
+**Visitor guidance:** Avoid disturbing wildlife, do not damage wetland vegetation or leave waste, respect local communities and follow access restrictions.
+
+### Mullaitivu Beach
+A coastal destination on Sri Lanka's north-eastern coast, offering a sandy shoreline and views of the Indian Ocean.
+
+**Visitor guidance:** Check sea conditions and weather before entering the water, follow local advice, respect fishing activities and keep the beach clean.
+
+### Kokkilai Sanctuary
+A coastal lagoon and wetland area recognised for its importance to waterbirds and other wetland biodiversity. Its habitats include lagoon waters, marshes and mangrove-associated areas.
+
+**Visitor guidance:** Observe birds from a distance, keep noise low, do not collect natural material and follow local access guidance.
+
+## 5. Vavuniya District
+
+Vavuniya is an inland district with religious, archaeological and cultural heritage.
+
+### Madukanda Vihara
+Also known as Madukanda Sri Dalada Viharaya, this Buddhist temple is associated with local traditions concerning the journey of the Sacred Tooth Relic. It is a place of worship and heritage.
+
+**Visitor guidance:** Dress modestly, remove footwear where requested, respect ceremonies and follow photography instructions.
+
+### Vavuniya Archaeological Museum
+A museum associated with the Department of Archaeology, presenting archaeological material relating to the region and its past. Specific exhibits and visitor arrangements should be confirmed with the relevant authority.
+
+**Visitor guidance:** Check current opening hours and access arrangements, do not touch displayed objects, and follow photography restrictions and staff instructions.
+
+## 6. Suggested Visit Planning
+
+These are broad geographic groupings, not fixed itineraries. Confirm travel times, road conditions, opening arrangements, weather and access restrictions before travel.
+
+- **Jaffna:** Nallur Kandaswamy Temple, Jaffna Fort and Jaffna Public Library offer cultural and historical experiences. Casuarina Beach and Keerimalai Springs can be separate coastal visits.
+- **Mannar:** Mannar Fort and the Baobab Tree can be considered as part of a visit to Mannar Island.
+- **Mullaitivu:** Nanthikadal Lagoon and Kokkilai Sanctuary are relevant for wetland and birdlife observation; Mullaitivu Beach offers a coastal experience.
+- **Vavuniya:** Madukanda Vihara and Vavuniya Archaeological Museum offer religious and archaeological heritage experiences.
+
+Do not assume all selected attractions can be visited comfortably in one day.
+
+## 7. Destination Image Asset Mapping
+
+All images created for this project are AI-generated illustrations. They are visual representations for the interface, not authentic photographs or documentary evidence of exact site details.
+
+**Province banner**
+- `northern-province-banner.png`
+- `frontend/src/assets/destinations/northern/`
+
+**Jaffna District**
+- `nallur-kandaswamy-temple.png`
+- `jaffna-fort.png`
+- `jaffna-public-library.png`
+- `casuarina-beach.png`
+- `keerimalai-springs.png`
+- Folder: `frontend/src/assets/destinations/northern/jaffna/`
+
+**Mannar District**
+- `mannar-fort.png`
+- `mannar-baobab-tree.png`
+- Folder: `frontend/src/assets/destinations/northern/mannar/`
+
+**Mullaitivu District**
+- `nanthikadal-lagoon.png`
+- `mullaitivu-beach.png`
+- `kokkilai-sanctuary.png`
+- Folder: `frontend/src/assets/destinations/northern/mullaitivu/`
+
+**Vavuniya District**
+- `madukanda-vihara.png`
+- `vavuniya-archaeological-museum.png`
+- Folder: `frontend/src/assets/destinations/northern/vavuniya/`
+
+AI-generated images may contain invented architectural, landscape or wildlife details. Use verified photographs and authoritative sources for factual identification.
+
+## 8. Suggested RAG Evaluation Questions
+
+1. How many administrative districts make up Northern Province?
+2. Which districts are included in this Ceylonova destination collection?
+3. Which district was intentionally excluded?
+4. Which deity is Nallur Kandaswamy Temple dedicated to?
+5. Which colonial powers controlled or modified Jaffna Fort?
+6. Why is Jaffna Public Library an important cultural landmark?
+7. What natural feature gives Casuarina Beach its name?
+8. What is Keerimalai Springs known for?
+9. Where is Mannar Fort located, and which colonial power originally built it?
+10. What makes the Mannar Baobab Tree distinctive?
+11. What type of ecosystem is Nanthikadal Lagoon?
+12. Why is Kokkilai important for birdlife?
+13. What precautions should visitors take at Mullaitivu Beach?
+14. What religious tradition is associated with Madukanda Vihara?
+15. Which authority is associated with the Vavuniya Archaeological Museum?
+16. What should visitors check before visiting the museum?
+17. What responsible practices should visitors follow in wetland habitats?
+18. What customs should visitors follow at Hindu and Buddhist religious sites?
+
+## 9. Answering Rules for the Tourism Assistant
+
+- Use retrieved source context as the primary basis for answers.
+- Distinguish Jaffna, Mannar, Mullaitivu and Vavuniya districts.
+- Explain that Northern Province has five administrative districts, while this curated collection intentionally excludes Kilinochchi.
+- Do not invent ticket prices, opening hours, museum exhibits, swimming safety, transport schedules, travel times or current access arrangements.
+- For religious sites, provide respectful visitor guidance and avoid unsupported claims.
+- For beaches, advise checking sea and weather conditions.
+- For lagoons and sanctuaries, emphasise responsible wildlife observation and habitat protection.
+- Distinguish established historical information from local traditions.
+- Do not present AI-generated illustrations as actual photographs.
+- If information is absent from retrieved context, say so and recommend checking an appropriate official source.
+
+## 10. Sources and Further Verification
+
+Use authoritative and current sources to verify historical details and operational visitor information:
+
+1. Sri Lanka Tourism: https://www.srilanka.travel/
+2. Sri Lanka Tourism Development Authority: https://www.sltda.gov.lk/
+3. Department of Archaeology, Sri Lanka: https://archaeology.gov.lk/
+4. Central Cultural Fund: https://ccf.gov.lk/
+5. Department of Wildlife Conservation: https://www.dwc.gov.lk/
+6. Department of Coast Conservation and Coastal Resource Management: https://coastal.gov.lk/
+7. UNESCO World Heritage Centre – Sri Lanka: https://whc.unesco.org/en/statesparties/lk
+
+**Data quality note:** This is a starting knowledge source for retrieval and chatbot testing. Confirm opening hours, entry arrangements, access restrictions, sea conditions, weather and local advisories with official or local authorities at the time of travel.

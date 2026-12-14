@@ -1,0 +1,81 @@
+## 7. Destination Image Asset Mapping
+
+All images created for this project are AI-generated illustrations. They are visual representations for the interface, not authentic photographs or documentary evidence of exact site details.
+
+**Province banner**
+- `northern-province-banner.png`
+- `frontend/src/assets/destinations/northern/`
+
+**Jaffna District**
+- `nallur-kandaswamy-temple.png`
+- `jaffna-fort.png`
+- `jaffna-public-library.png`
+- `casuarina-beach.png`
+- `keerimalai-springs.png`
+- Folder: `frontend/src/assets/destinations/northern/jaffna/`
+
+**Mannar District**
+- `mannar-fort.png`
+- `mannar-baobab-tree.png`
+- Folder: `frontend/src/assets/destinations/northern/mannar/`
+
+**Mullaitivu District**
+- `nanthikadal-lagoon.png`
+- `mullaitivu-beach.png`
+- `kokkilai-sanctuary.png`
+- Folder: `frontend/src/assets/destinations/northern/mullaitivu/`
+
+**Vavuniya District**
+- `madukanda-vihara.png`
+- `vavuniya-archaeological-museum.png`
+- Folder: `frontend/src/assets/destinations/northern/vavuniya/`
+
+AI-generated images may contain invented architectural, landscape or wildlife details. Use verified photographs and authoritative sources for factual identification.
+
+## 8. Suggested RAG Evaluation Questions
+
+1. How many administrative districts make up Northern Province?
+2. Which districts are included in this Ceylonova destination collection?
+3. Which district was intentionally excluded?
+4. Which deity is Nallur Kandaswamy Temple dedicated to?
+5. Which colonial powers controlled or modified Jaffna Fort?
+6. Why is Jaffna Public Library an important cultural landmark?
+7. What natural feature gives Casuarina Beach its name?
+8. What is Keerimalai Springs known for?
+9. Where is Mannar Fort located, and which colonial power originally built it?
+10. What makes the Mannar Baobab Tree distinctive?
+11. What type of ecosystem is Nanthikadal Lagoon?
+12. Why is Kokkilai important for birdlife?
+13. What precautions should visitors take at Mullaitivu Beach?
+14. What religious tradition is associated with Madukanda Vihara?
+15. Which authority is associated with the Vavuniya Archaeological Museum?
+16. What should visitors check before visiting the museum?
+17. What responsible practices should visitors follow in wetland habitats?
+18. What customs should visitors follow at Hindu and Buddhist religious sites?
+
+## 9. Answering Rules for the Tourism Assistant
+
+- Use retrieved source context as the primary basis for answers.
+- Distinguish Jaffna, Mannar, Mullaitivu and Vavuniya districts.
+- Explain that Northern Province has five administrative districts, while this curated collection intentionally excludes Kilinochchi.
+- Do not invent ticket prices, opening hours, museum exhibits, swimming safety, transport schedules, travel times or current access arrangements.
+- For religious sites, provide respectful visitor guidance and avoid unsupported claims.
+- For beaches, advise checking sea and weather conditions.
+- For lagoons and sanctuaries, emphasise responsible wildlife observation and habitat protection.
+- Distinguish established historical information from local traditions.
+- Do not present AI-generated illustrations as actual photographs.
+- If information is absent from retrieved context, say so and recommend checking an appropriate official source.
+
+## 10. Sources and Further Verification
+
+Use authoritative and current sources to verify historical details and operational visitor information:
+
+1. Sri Lanka Tourism: https://www.srilanka.travel/
+2. Sri Lanka Tourism Development Authority: https://www.sltda.gov.lk/
+3. Department of Archaeology, Sri Lanka: https://archaeology.gov.lk/
+4. Central Cultural Fund: https://ccf.gov.lk/
+5. Department of Wildlife Conservation: https://www.dwc.gov.lk/
+6. Department of Coast Conservation and Coastal Resource Management: https://coastal.gov.lk/
+7. UNESCO World Heritage Centre – Sri Lanka: https://whc.unesco.org/en/statesparties/lk
+
+**Data quality note:** This is a starting knowledge source for retrieval and chatbot testing. Confirm opening hours, entry arrangements, access restrictions, sea conditions, weather and local advisories with official or local authorities at the time of travel.

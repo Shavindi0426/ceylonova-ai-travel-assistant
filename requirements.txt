@@ -1,0 +1,27 @@
+pypdf
+sentence-transformers
+chromadb
+langchain-text-splitters
+
+
+
+pypdf
+sentence-transformers
+chromadb
+langchain-text-splitters
+
+# FastAPI
+fastapi
+uvicorn
+
+# PostgreSQL
+sqlalchemy
+psycopg[binary]
+
+# Authentication
+pwdlib[argon2]
+PyJWT
+
+# Configuration and validation
+python-dotenv
+email-validator

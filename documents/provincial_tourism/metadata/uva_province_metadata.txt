@@ -1,0 +1,68 @@
+## 5. Destination Image Asset Mapping
+
+The following Ceylonova assets are AI-generated illustrations. They are intended as visual representations for the interface and must not be presented as authentic photographs or documentary evidence of exact site details.
+
+**Uva Province banner**
+- `uva-province-banner.png`
+- Suggested folder: `frontend/src/assets/destinations/uva/`
+
+**Badulla District destination images**
+- `nine-arch-bridge.png`
+- `dunhinda-falls.png`
+- `diyaluma-falls.png`
+- `muthiyangana-raja-maha-vihara.png`
+- `bogoda-wooden-bridge.png`
+- `dowa-rock-temple.png`
+
+Suggested folder:
+`frontend/src/assets/destinations/uva/badulla/`
+
+## 6. Suggested RAG Evaluation Questions
+
+1. Which two districts make up Uva Province?
+2. Which district is covered by the current Ceylonova Uva destination-image collection?
+3. What is Nine Arch Bridge, and where is it located?
+4. What natural setting surrounds Dunhinda Falls?
+5. Where is Diyaluma Falls located?
+6. What safety precautions should visitors take around Diyaluma Falls?
+7. What is the religious significance of Muthiyangana Raja Maha Viharaya?
+8. What makes Bogoda Wooden Bridge distinctive?
+9. What is Dowa Rock Temple known for?
+10. Which Uva attractions are associated with the Ella area?
+11. Which attractions in this document are waterfalls?
+12. Which destinations are cultural or religious heritage sites?
+13. Which additional Badulla District destinations could be added to the Ceylonova collection?
+14. Why should visitors check local access and safety conditions before visiting waterfalls?
+15. Are the destination illustrations actual photographs?
+
+## 7. Answering Rules for the Tourism Assistant
+
+- Use retrieved source context as the primary basis for answers.
+- Distinguish Uva Province as a whole from the current Badulla District-focused collection.
+- Do not imply that Monaragala District is covered in detail by this document.
+- Do not invent admission prices, opening hours, train schedules, travel times, guide fees or current access conditions.
+- For waterfalls, cliff areas and natural pools, prioritise safety and advise visitors to check current local guidance.
+- For temples, provide respectful visitor etiquette and avoid assuming all sites have identical rules.
+- Do not imply that AI-generated destination illustrations are actual photographs.
+- If requested information is not available in retrieved context, say that the available information does not specify it.
+
+## 8. Sources and Further Verification
+
+The following sources were used for the province and destination overview:
+
+1. Uva Provincial Council – Destinations in Uva:
+   https://up.gov.lk/new/excursions
+
+2. Uva Provincial Council – Official Uva website:
+   https://up.gov.lk/new/
+
+3. Visit Badulla – Badulla destination guide:
+   https://visitbadulla.lk/
+
+4. Sri Lanka Tourism – Dowa Rock Temple:
+   https://www.srilanka.travel/attractions/dowa-rock-temple
+
+5. Visit Uva – Badulla destination guide:
+   https://visituva.lk/zone/badulla
+
+**Data quality note:** This document is a starting knowledge source for retrieval and chatbot testing. Confirm current opening hours, ticket prices, train operations, road conditions, weather, access restrictions and safety advisories from official or local sources at the time of travel.

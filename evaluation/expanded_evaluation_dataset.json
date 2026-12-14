@@ -1,0 +1,320 @@
+
+[
+  {
+    "question_id": "Q006",
+    "question": "How can rural communities benefit from tourism development?",
+    "answerability": "present",
+    "category": "partial",
+    "relevant_document_ids": [
+      "01_national_tourism_policy_2024",
+      "09_agrotourism_toolkit",
+      "05_visitor_arrival_trends"
+    ],
+    "candidate_chunk_ids": [
+      "DOC9_CHUNK60",
+      "DOC1_CHUNK11",
+      "DOC1_CHUNK60",
+      "DOC5_CHUNK53",
+      "DOC1_CHUNK16"
+    ],
+    "relevant_chunk_ids": [
+      "DOC1_CHUNK11",
+      "DOC1_CHUNK60"
+    ],
+    "partial_chunk_ids": [
+      "DOC9_CHUNK60",
+      "DOC5_CHUNK53"
+    ],
+    "irrelevant_chunk_ids": [
+      "DOC1_CHUNK16"
+    ],
+    "label_status": "verified_from_retrieval_results"
+  },
+  {
+    "question_id": "Q007",
+    "question": "What marketing strategies can adventure tourism businesses use to attract international visitors?",
+    "answerability": "present",
+    "category": "partial",
+    "relevant_document_ids": [
+      "01_national_tourism_policy_2024",
+      "10_adventure_tourism_toolkit"
+    ],
+    "candidate_chunk_ids": [
+      "DOC1_CHUNK80",
+      "DOC1_CHUNK79",
+      "DOC10_CHUNK1",
+      "DOC10_CHUNK26",
+      "DOC12_CHUNK1"
+    ],
+    "relevant_chunk_ids": [
+      "DOC1_CHUNK80"
+    ],
+    "partial_chunk_ids": [
+      "DOC1_CHUNK79",
+      "DOC10_CHUNK1",
+      "DOC10_CHUNK26"
+    ],
+    "irrelevant_chunk_ids": [
+      "DOC12_CHUNK1"
+    ],
+    "label_status": "verified_from_retrieval_results"
+  },
+  
+{
+  "question_id": "Q008",
+  "question": "What challenges affect sustainable wildlife tourism development?",
+  "answerability": "present",
+  "category": "partial",
+  "relevant_document_ids": [
+    "01_national_tourism_policy_2024",
+    "12_nature_wildlife_toolkit"
+  ],
+  "candidate_chunk_ids": [
+    "DOC1_CHUNK11",
+    "DOC12_CHUNK2",
+    "DOC1_CHUNK47",
+    "DOC12_CHUNK12",
+    "DOC12_CHUNK9"
+  ],
+  "relevant_chunk_ids": [],
+  "partial_chunk_ids": [
+    "DOC1_CHUNK11",
+    "DOC1_CHUNK47",
+    "DOC12_CHUNK12",
+    "DOC12_CHUNK9"
+  ],
+  "irrelevant_chunk_ids": [
+    "DOC12_CHUNK2"
+  ],
+  "additional_relevant_chunk_ids": [
+    "DOC12_CHUNK29",
+    "DOC12_CHUNK30"
+  ],
+  "label_status": "verified_against_source_document"
+}
+,
+  
+{
+  "question_id": "Q009",
+  "question": "How does cultural heritage tourism support local communities?",
+  "answerability": "present",
+  "category": "partial",
+  "relevant_document_ids": [
+    "01_national_tourism_policy_2024",
+    "11_culture_heritage_toolkit"
+  ],
+  "candidate_chunk_ids": [
+    "DOC11_CHUNK2",
+    "DOC1_CHUNK71",
+    "DOC1_CHUNK11",
+    "DOC11_CHUNK41",
+    "DOC1_CHUNK24"
+  ],
+  "relevant_chunk_ids": [
+    "DOC1_CHUNK71",
+    "DOC1_CHUNK11",
+    "DOC1_CHUNK24"
+  ],
+  "partial_chunk_ids": [
+    "DOC11_CHUNK2"
+  ],
+  "irrelevant_chunk_ids": [
+    "DOC11_CHUNK41"
+  ],
+  "label_status": "verified_from_retrieval_results"
+}
+,
+  {
+  "question_id": "Q010",
+  "question": "What are the major characteristics of tourists visiting Sri Lanka?",
+  "answerability": "present",
+  "category": "partial",
+  "relevant_document_ids": [
+    "02_annual_statistical_report_2023",
+    "05_visitor_arrival_trends"
+  ],
+  "candidate_chunk_ids": [
+    "DOC2_CHUNK31",
+    "DOC5_CHUNK46",
+    "DOC5_CHUNK16",
+    "DOC2_CHUNK32",
+    "DOC5_CHUNK15"
+  ],
+  "relevant_chunk_ids": [
+    "DOC2_CHUNK31",
+    "DOC2_CHUNK32"
+  ],
+  "partial_chunk_ids": [
+    "DOC5_CHUNK46",
+    "DOC5_CHUNK16",
+    "DOC5_CHUNK15"
+  ],
+  "irrelevant_chunk_ids": [],
+  "label_status": "verified_from_retrieval_results"
+},
+  {
+  "question_id": "Q011",
+  "question": "What is the current USD/LKR exchange rate today?",
+  "answerability": "absent",
+  "category": "unanswerable",
+  "relevant_document_ids": [],
+  "candidate_chunk_ids": [
+    "DOC2_CHUNK6",
+    "DOC2_CHUNK22",
+    "DOC6_CHUNK2",
+    "DOC7_CHUNK4",
+    "DOC6_CHUNK7"
+  ],
+  "relevant_chunk_ids": [],
+  "partial_chunk_ids": [],
+  "irrelevant_chunk_ids": [
+    "DOC2_CHUNK6",
+    "DOC2_CHUNK22",
+    "DOC6_CHUNK2",
+    "DOC7_CHUNK4",
+    "DOC6_CHUNK7"
+  ],
+  "label_status": "verified_from_retrieval_results"
+},
+  {
+  "question_id": "Q012",
+  "question": "What is the current weather forecast for Ella?",
+  "answerability": "absent",
+  "category": "unanswerable",
+  "relevant_document_ids": [],
+  "candidate_chunk_ids": [
+    "DOC5_CHUNK68",
+    "DOC5_CHUNK67",
+    "DOC5_CHUNK66",
+    "DOC5_CHUNK47",
+    "DOC5_CHUNK69"
+  ],
+  "relevant_chunk_ids": [],
+  "partial_chunk_ids": [],
+  "irrelevant_chunk_ids": [
+    "DOC5_CHUNK68",
+    "DOC5_CHUNK67",
+    "DOC5_CHUNK66",
+    "DOC5_CHUNK47",
+    "DOC5_CHUNK69"
+  ],
+  "label_status": "verified_from_retrieval_results"
+},
+  {
+  "question_id": "Q013",
+  "question": "What are the current room prices of five-star hotels in Colombo?",
+  "answerability": "partial",
+  "category": "partial",
+  "relevant_document_ids": [
+    "02_annual_statistical_report_2023"
+  ],
+  "candidate_chunk_ids": [
+    "DOC2_CHUNK55",
+    "DOC2_CHUNK57",
+    "DOC2_CHUNK50",
+    "DOC2_CHUNK56",
+    "DOC2_CHUNK49"
+  ],
+  "relevant_chunk_ids": [],
+  "partial_chunk_ids": [
+    "DOC2_CHUNK55",
+    "DOC2_CHUNK57",
+    "DOC2_CHUNK50",
+    "DOC2_CHUNK56",
+    "DOC2_CHUNK49"
+  ],
+  "irrelevant_chunk_ids": [],
+  "label_status": "verified_from_retrieval_results"
+},
+  {
+  "question_id": "Q014",
+  "question": "What are the flight departure schedules from Colombo to London today?",
+  "answerability": "absent",
+  "category": "unanswerable",
+  "relevant_document_ids": [],
+  "candidate_chunk_ids": [
+    "DOC5_CHUNK12",
+    "DOC2_CHUNK14",
+    "DOC5_CHUNK68",
+    "DOC2_CHUNK59",
+    "DOC5_CHUNK62"
+  ],
+  "relevant_chunk_ids": [],
+  "partial_chunk_ids": [],
+  "irrelevant_chunk_ids": [
+    "DOC5_CHUNK12",
+    "DOC2_CHUNK14",
+    "DOC5_CHUNK68",
+    "DOC2_CHUNK59",
+    "DOC5_CHUNK62"
+  ],
+  "label_status": "verified_from_retrieval_results"
+},
+  {
+  "question_id": "Q015",
+  "question": "What is the current foreign visitor ticket price for Sigiriya?",
+  "answerability": "partial",
+  "category": "partial",
+  "relevant_document_ids": [
+    "02_annual_statistical_report_2023",
+    "05_visitor_arrival_trends"
+  ],
+  "candidate_chunk_ids": [
+    "DOC2_CHUNK140",
+    "DOC5_CHUNK47",
+    "DOC5_CHUNK23",
+    "DOC5_CHUNK24",
+    "DOC6_CHUNK2"
+  ],
+  "relevant_chunk_ids": [],
+  "partial_chunk_ids": [
+    "DOC2_CHUNK140",
+    "DOC5_CHUNK47",
+    "DOC5_CHUNK23"
+  ],
+  "irrelevant_chunk_ids": [
+    "DOC5_CHUNK24",
+    "DOC6_CHUNK2"
+  ],
+  "label_status": "verified_from_retrieval_results"
+},
+  {
+    "question_id": "Q016",
+    "question": "What differences appear between the 2022 tourist arrival figures reported in Table III and Table 1?",
+    "answerability": "present",
+    "category": "conflicting",
+    "relevant_document_ids": [
+      "02_annual_statistical_report_2023"
+    ],
+    "candidate_chunk_ids": [
+      "DOC2_CHUNK23",
+      "DOC2_CHUNK24",
+      "DOC2_CHUNK66",
+      "DOC2_CHUNK67"
+    ],
+    "relevant_chunk_ids": [
+      "DOC2_CHUNK23",
+      "DOC2_CHUNK66",
+      "DOC2_CHUNK67"
+    ],
+    "partial_chunk_ids": [],
+    "irrelevant_chunk_ids": [
+      "DOC2_CHUNK24"
+    ],
+    "conflicting_information": {
+      "Americas": {
+        "Table III": 51427,
+        "Table 1": 51429
+      },
+      "Africa": {
+        "Table III": 4671,
+        "Table 1": 4679
+      },
+      "Asia & Pacific": {
+        "Table III": 213547,
+        "Table 1": 213537
+      }
+    },
+    "label_status": "verified_against_original_pdf"
+  }
+]

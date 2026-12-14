@@ -1,0 +1,136 @@
+
+[
+    {
+        "question_id": "Q001",
+        "question": "What adventure tourism activities are available in Sri Lanka?",
+        "answerability": "present",
+        "relevant_document_ids": [
+            "10_adventure_tourism_toolkit"
+        ],
+        "candidate_chunk_ids": [
+            "DOC10_CHUNK51",
+            "DOC3_CHUNK35",
+            "DOC10_CHUNK2",
+            "DOC5_CHUNK53",
+            "DOC3_CHUNK26"
+        ],
+        "relevant_chunk_ids": [
+            "DOC10_CHUNK51"
+        ],
+        "partial_chunk_ids": [
+            "DOC3_CHUNK35",
+            "DOC10_CHUNK2"
+        ],
+        "irrelevant_chunk_ids": [
+            "DOC5_CHUNK53",
+            "DOC3_CHUNK26"
+        ],
+        "label_status": "candidate_labels_reviewed"
+    },
+    {
+        "question_id": "Q002",
+        "question": "What are the objectives of Sri Lanka's National Tourism Policy?",
+        "answerability": "present",
+        "relevant_document_ids": [
+            "01_national_tourism_policy_2024"
+        ],
+        "candidate_chunk_ids": [
+            "DOC1_CHUNK26",
+            "DOC3_CHUNK24",
+            "DOC1_CHUNK1",
+            "DOC1_CHUNK14",
+            "DOC3_CHUNK25"
+        ],
+        "relevant_chunk_ids": [
+            "DOC1_CHUNK26"
+        ],
+        "partial_chunk_ids": [
+            "DOC3_CHUNK24",
+            "DOC1_CHUNK14"
+        ],
+        "irrelevant_chunk_ids": [
+            "DOC1_CHUNK1",
+            "DOC3_CHUNK25"
+        ],
+        "label_status": "candidate_labels_reviewed"
+    },
+    {
+        "question_id": "Q003",
+        "question": "How did the economic crisis affect tourism in Sri Lanka?",
+        "answerability": "present",
+        "relevant_document_ids": [
+            "06_economic_crisis_tourism_2022"
+        ],
+        "candidate_chunk_ids": [
+            "DOC6_CHUNK1",
+            "DOC3_CHUNK6",
+            "DOC7_CHUNK1",
+            "DOC6_CHUNK5",
+            "DOC7_CHUNK2"
+        ],
+        "relevant_chunk_ids": [
+            "DOC6_CHUNK1",
+            "DOC3_CHUNK6",
+            "DOC6_CHUNK5"
+        ],
+        "partial_chunk_ids": [
+            "DOC7_CHUNK1",
+            "DOC7_CHUNK2"
+        ],
+        "irrelevant_chunk_ids": [],
+        "label_status": "candidate_labels_reviewed"
+    },
+    {
+        "question_id": "Q004",
+        "question": "What are the benefits of agrotourism?",
+        "answerability": "present",
+        "relevant_document_ids": [
+            "09_agrotourism_toolkit"
+        ],
+        "candidate_chunk_ids": [
+            "DOC9_CHUNK30",
+            "DOC9_CHUNK2",
+            "DOC9_CHUNK7",
+            "DOC9_CHUNK17",
+            "DOC9_CHUNK80"
+        ],
+        "relevant_chunk_ids": [
+            "DOC9_CHUNK2"
+        ],
+        "partial_chunk_ids": [
+            "DOC9_CHUNK30",
+            "DOC9_CHUNK7",
+            "DOC9_CHUNK17",
+            "DOC9_CHUNK80"
+        ],
+        "irrelevant_chunk_ids": [],
+        "label_status": "candidate_labels_reviewed"
+    },
+    {
+        "question_id": "Q005",
+        "question": "What are the important wildlife tourism opportunities in Sri Lanka?",
+        "answerability": "present",
+        "relevant_document_ids": [
+            "12_nature_wildlife_toolkit"
+        ],
+        "candidate_chunk_ids": [
+            "DOC3_CHUNK35",
+            "DOC3_CHUNK56",
+            "DOC12_CHUNK58",
+            "DOC1_CHUNK46",
+            "DOC2_CHUNK34"
+        ],
+        "relevant_chunk_ids": [
+            "DOC12_CHUNK58"
+        ],
+        "partial_chunk_ids": [
+            "DOC3_CHUNK35"
+        ],
+        "irrelevant_chunk_ids": [
+            "DOC3_CHUNK56",
+            "DOC1_CHUNK46",
+            "DOC2_CHUNK34"
+        ],
+        "label_status": "candidate_labels_reviewed"
+    }
+]

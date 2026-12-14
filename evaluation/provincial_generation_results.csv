@@ -1,0 +1,172 @@
+﻿question_id,question,answerability,retrieved_documents,answer,answer_correctness,faithfulness,context_relevance,hallucination_risk,answerability_handling,covered_points,missing_points,unsupported_claims,evaluation_reason
+P001,What are the main tourist attractions in Central Province?,present,"[""05_visitor_arrival_trends"", ""03_tourism_action_plan_2022_2025"", ""central_province_knowledge"", ""02_annual_statistical_report_2023""]","Based on the provided context, the main tourist attractions and destinations identified in the Central Province (and the central cultural and hill country region) include:
+
+### Destinations in Matale District & Knuckles Region
+* **Riverston**: A scenic mountain route and viewpoint located in the Matale District within the Knuckles region. It is often visited alongside nearby nature attractions such as **Pitawala Pathana**.
+* **Sera Ella**: A scenic waterfall and nature destination in the Knuckles region (near the Poththatawela and Illukkumbura area), listed by the Central Province Tourism Department.
+* **Moragahakanda Reservoir**: A major reservoir, landscape, and engineering site in the Matale District, accessible via the Naula-Elahera road.
+* **Bowatenna Reservoir**: A reservoir and landscape destination in the Matale District located near the Matale-Dambulla A9 road.
+
+### Key Central Region & Hill Country Destinations
+* **Kandy**: A key destination in the central region cultural heartland, attracting 19% of Chinese visitors.
+* **Sigiriya**: An iconic cultural heritage site, accounting for 10% of Chinese tourist visits.
+* **Dambulla**: A cultural heritage site, accounting for 10% of Chinese tourist visits.
+* **Nuwara Eliya**: A scenic hill country destination attracting 5% of Chinese visitors, known for scenic landscapes and tea plantations.
+
+---
+
+### Sources
+* **central_province_knowledge.txt** (Chunk ID: `DOC13_CHUNK7`)
+* **05_visitor_arrival_trends.txt** (Chunk IDs: `DOC5_CHUNK29`, `DOC5_CHUNK30`)",55.0,100.0,75.0,0.0,90.0,"[""Identified Sigiriya, Dambulla, and Knuckles region attractions (Riverston, Sera Ella) in relation to Matale/Central region."", ""Identified Kandy and Nuwara Eliya as key central/hill country destinations.""]","[""Kandy District detailed attractions (Temple of the Sacred Tooth Relic, Kandy Lake, Peradeniya Royal Botanical Gardens, Udawatta Kele Forest Reserve) are missing."", ""Nuwara Eliya District detailed attractions (Horton Plains National Park, Hakgala Botanic Gardens, Gregory Lake, Victoria Park) are missing."", ""Attractions were not all explicitly categorized under their specific district headings (Kandy, Sigiriya, Dambulla, and Nuwara Eliya were grouped under a general central region heading).""]",[],"The generated answer is strictly faithful to the provided context and contains zero hallucinations. However, the retrieved context lacks several specific expected attractions (such as the Temple of the Sacred Tooth Relic, Horton Plains, Peradeniya Gardens, etc.), preventing the model from covering all expected answer points."
+P002,What tourist attractions can visitors explore in Kandy District?,present,"[""05_visitor_arrival_trends"", ""central_province_knowledge""]","Based on the provided context, visitors to the Kandy District can explore the following tourist attractions:
+
+### Key Tourist Attractions in Kandy District
+
+* **Lankatilaka Raja Maha Viharaya**: A historic Buddhist temple set in a scenic environment.
+* **Gadaladeniya Viharaya**: A historic Buddhist temple and heritage destination located in the Pilimathalawa area.
+* **Ambuluwawa Biodiversity Complex**: A site for recreation, biodiversity, and elevated viewpoints, famous for its tower offering views of the hill country; located in the Gampola area.
+* **Hanthana Mountain Range**: A popular nature and hiking/trekking destination featuring several routes, located near Kandy city.
+* **Bahirawakanda Vihara Buddha Statue**: A religious site and viewpoint situated in Bahirawakanda, Kandy.
+* **Cultural Sites and Tea Plantations**: Broadly, Kandy is known in the central highlands for its cultural heritage sites and picturesque tea plantations.
+
+---
+
+### Sources
+* **Source Document**: `central_province_knowledge.txt` (Chunk ID: `DOC13_CHUNK4`)
+* **Source Document**: `05_visitor_arrival_trends.txt` (Chunk ID: `DOC5_CHUNK9`)",40.0,100.0,60.0,0.0,80.0,"[""Other attractions include Embekke Devalaya, Gadaladeniya Viharaya, Ambuluwawa Biodiversity Complex, Hanthana Mountain Range and Bahirawakanda Buddha Statue.""]","[""The Temple of the Sacred Tooth Relic is a major Buddhist religious site in Kandy."", ""Kandy Lake is a prominent city landmark beside the Temple of the Sacred Tooth Relic."", ""Peradeniya Royal Botanical Gardens is known for its extensive plant collections and landscaped grounds."", ""Udawatta Kele Forest Reserve offers nature trails and birdwatching opportunities.""]",[]," The generated answer is completely faithful to the retrieved context and contains zero hallucinations. However, the retrieved context lacked information about major attractions such as the Temple of the Sacred Tooth Relic, Kandy Lake, Peradeniya Royal Botanical Gardens, and Udawatta Kele Forest Reserve, leading to a low answer correctness score against the benchmark expected answer points."
+P003,What are the popular tourist attractions in Matale District?,present,"[""05_visitor_arrival_trends"", ""02_annual_statistical_report_2023""]","### Popular Tourist Attractions in Matale District
+
+Based on the provided context, Matale District offers a mix of historical, natural, and cultural attractions:
+
+* **Sigiriya:** The context specifically highlights Matale for its historical and natural attractions, notably as the location of **Sigiriya**.
+* **General Attractions:** The district is popular among international visitors (such as Chinese and German tourists) for its:
+  * Cultural explorations and historical sites
+  * Natural attractions and scenic landscapes
+
+---
+
+### Sources & Chunk References
+
+* **Source Document:** `05_visitor_arrival_trends.txt`
+  * **Chunk ID:** `DOC5_CHUNK9` (Mentions Matale offering historical and natural attractions, specifically Sigiriya)
+  * **Chunk ID:** `DOC5_CHUNK27` (Mentions Matale's popularity for cultural explorations and scenic landscapes)
+  * **Chunk ID:** `DOC5_CHUNK33` (Mentions Matale attracting tourists for cultural and historical attractions)",30.0,100.0,40.0,0.0,75.0,"[""Sigiriya Rock Fortress is an ancient rock fortress and archaeological heritage site.""]","[""Dambulla Cave Temple is a major Buddhist pilgrimage and heritage site."", ""The Knuckles Mountain Range is known for mountain scenery, forests and biodiversity and spans parts of Kandy and Matale districts."", ""Pitawala Pathana is a highland grassland landscape associated with the Riverston area."", ""Other listed destinations include Bowatenna Reservoir and Kandalama Lake.""]",[],"The chatbot faithfully answered using only the provided retrieved context, correctly identifying Sigiriya. However, the retrieved context itself was incomplete and lacked information on Dambulla Cave Temple, Knuckles Mountain Range, Pitawala Pathana, Bowatenna Reservoir, and Kandalama Lake, causing the answer to miss 4 out of 5 expected answer points."
+P004,What are the main attractions in Nuwara Eliya District?,present,"[""central_province_knowledge"", ""05_visitor_arrival_trends""]","Based on the provided context, Nuwara Eliya District is located in the central highlands of Sri Lanka and is well-known for its cool weather, picturesque tea plantations, waterfalls, gardens, mountain viewpoints, and colonial-era heritage. 
+
+Here are the main attractions in Nuwara Eliya District mentioned in the retrieved documents:
+
+### Key Attractions in Nuwara Eliya District
+
+* **Horton Plains National Park**: A protected highland landscape consisting of grassland and montane forest. Key visitor features include the **World's End** viewpoint and **Baker's Falls**.
+* **Hakgala Botanic Gardens**: A botanical garden located on Badulla Road, south-east of Nuwara Eliya town.
+* **Single Tree Hill**: A panoramic viewpoint overlooking Nuwara Eliya offering views towards Hakgala Mountain, the Pidurutalagala range, Gregory Lake, and the northern part of Horton Plains.
+* **Pidurutalagala (Mount Pedro)**: The highest mountain in Sri Lanka, located above and overlooking Nuwara Eliya.
+* **Damro Labookellie Tea Centre**: Formerly known as Mackwoods Labookellie Tea Centre, this tea tourism destination is located along the Peradeniya-Badulla-Chenkaladi Highway.
+* **St. Clair's Falls and Devon Falls**: Well-known waterfalls set in the tea-growing highlands, located in the Talawakele area.
+* **Ambewela (Ambewela Farm)**: A nature attraction associated with open highland pasture landscapes.
+
+---
+
+### Source References
+
+* **Source Document:** `central_province_knowledge.txt`
+  * **Chunk IDs:** `DOC13_CHUNK9`, `DOC13_CHUNK12`, `DOC13_CHUNK13`
+* **Source Document:** `05_visitor_arrival_trends.txt`
+  * **Chunk ID:** `DOC5_CHUNK9`",45.0,100.0,80.0,0.0,85.0,"[""Horton Plains National Park is a highland landscape featuring World's End viewpoint and Baker's Falls."", ""Hakgala Botanic Gardens (mentioned, though details on rose garden/collections were missing from context)""]","[""Gregory Lake offers activities including boating, cycling, pony rides and lakeside walks."", ""Victoria Park is known for landscaped surroundings, flowers and birdlife."", ""Other attractions include Ramboda Falls, Lover's Leap Waterfall and Seetha Amman Kovil.""]",[],"The chatbot strictly adhered to the retrieved context and generated no hallucinations (100% faithful). However, because the retrieved context chunks lacked information on Victoria Park, Ramboda Falls, Lover's Leap, Seetha Amman Kovil, and Gregory Lake activities, the generated answer missed several expected points, resulting in a lower answer correctness score."
+P005,What are the popular tourist attractions in Jaffna District?,present,"[""05_visitor_arrival_trends"", ""northern_province_knowledge""]","Based on the provided context, Jaffna District is recognized for its Tamil cultural heritage, Hindu temples, historic sites, and coastal landscapes. 
+
+### Key Tourist Attractions in Jaffna District
+
+* **Nallur Kandaswamy Temple:** A major Hindu temple dedicated to Lord Murugan, renowned for its Dravidian-style architecture and ornate *gopuram*. It is a major religious and cultural center associated with the annual Nallur Festival.
+* **Jaffna Fort:** A historical colonial-era fortification.
+* **Jaffna Public Library:** A significant cultural institution in the district.
+* **Casuarina Beach:** A popular beach along Jaffna's coastline.
+* **Keerimalai Springs:** A notable natural attraction located in Jaffna District.
+
+---
+
+### Tourist Interest and Visitation Context
+
+* **UK Tourists:** The cultural city of Jaffna accounts for **10%** of tourist choices among visitors from the UK, serving as a significant attraction.
+* **Domestic Tourists:** Jaffna ranks 12th among key domestic tourist destinations in Sri Lanka, capturing **3.73%** of domestic tourist visitations.
+
+---
+
+### Sources
+* **Source Document:** `northern_province_knowledge.txt` (Chunk ID: `DOC17_CHUNK1`)
+* **Source Document:** `05_visitor_arrival_trends.txt` (Chunk IDs: `DOC5_CHUNK20`, `DOC5_CHUNK34`)",95.0,100.0,90.0,0.0,100.0,"[""Nallur Kandaswamy Temple is a major Hindu temple dedicated to Lord Murugan."", ""Jaffna Fort is a historic coastal fortification originally built by the Portuguese and later expanded by the Dutch."", ""Jaffna Public Library is an important cultural and educational landmark."", ""Casuarina Beach is known for its sandy shoreline and casuarina trees."", ""Keerimalai Springs is a bathing and pilgrimage site near the northern coast of the Jaffna Peninsula.""]",[],[],"The generated answer correctly identifies all five popular tourist attractions in Jaffna District mentioned in the expected answer points and context. It accurately details Nallur Kandaswamy Temple, Jaffna Fort, Jaffna Public Library, Casuarina Beach, and Keerimalai Springs while adhering strictly to the provided text. Additional visitation statistics included from the retrieved context are fully faithful."
+P006,Describe Nallur Kandaswamy Temple and Jaffna Fort.,present,"[""northern_province_knowledge"", ""north_western_province_knowledge"", ""eastern_province_knowledge""]","### Nallur Kandaswamy Temple
+
+* **Overview & Features:** Located in the Jaffna District of the Northern Province, Nallur Kandaswamy Temple is a major Hindu temple dedicated to Lord Murugan. It is recognized for its Dravidian-style architecture and ornate *gopuram*. The temple serves as an important religious and cultural centre and is associated with the annual Nallur Festival.
+* **Visitor Guidance:** 
+  * Dress modestly.
+  * Remove footwear where required.
+  * Respect worshippers and ceremonies.
+  * Follow temple rules on photography and access.
+  * Check festival dates before visiting.
+
+---
+
+### Jaffna Fort
+
+* **Overview & Features:** Located in the Jaffna District of the Northern Province, Jaffna Fort is a historic coastal fortification originally built by the Portuguese and later expanded and modified by the Dutch. Its defensive walls and bastions reflect the colonial history and strategic importance of the Jaffna Peninsula.
+* **Visitor Guidance:** 
+  * Stay in permitted areas.
+  * Take care on uneven surfaces.
+  * Do not damage historic masonry.
+  * Check current access arrangements before visiting.
+
+---
+
+### Source References
+
+* **Document:** `northern_province_knowledge.txt`
+  * **Chunk IDs:** `DOC17_CHUNK1`, `DOC17_CHUNK2`, `DOC17_CHUNK6`",100.0,100.0,100.0,0.0,100.0,"[""Nallur Kandaswamy Temple is a major Hindu temple dedicated to Lord Murugan."", ""The temple is known for its Dravidian-style architecture and ornate gopuram."", ""The temple is associated with the annual Nallur Festival."", ""Jaffna Fort is a historic coastal fortification originally built by the Portuguese and later expanded and modified by the Dutch."", ""The fort's defensive walls and bastions reflect the colonial history and strategic importance of the Jaffna Peninsula.""]",[],[],"The generated answer is completely accurate, fully detailed, and covers all 5 expected answer points using information directly verified by the retrieved context. No hallucinations or unsupported claims were present."
+P007,What tourist attractions can visitors explore in Trincomalee District?,present,"[""05_visitor_arrival_trends"", ""eastern_province_knowledge""]","### Tourist Attractions in Trincomalee District
+
+Based on the provided context, visitors to the Trincomalee District can explore the following attractions:
+
+* **Nilaveli Beach**
+* **Pigeon Island National Park**
+* **Koneswaram Temple**
+* **Marble Beach**
+* **Fort Frederick**
+
+---
+
+### Source References
+* **Document:** `eastern_province_knowledge.txt` | **Chunk ID:** `DOC14_CHUNK1`",95.0,100.0,80.0,0.0,100.0,"[""Nilaveli Beach is known for its sandy shoreline and access to marine activities."", ""Pigeon Island National Park is a marine national park associated with snorkelling, coral reefs and marine life."", ""Koneswaram Temple is a Hindu temple situated on Swami Rock overlooking Trincomalee harbour and the sea."", ""Marble Beach is a coastal destination known for its sandy shore and clear water."", ""Fort Frederick is a historic fortification originally built by the Portuguese and later used by other colonial powers.""]",[],[], The generated answer perfectly lists all five expected tourist attractions for Trincomalee District directly from the retrieved context. All statements are fully faithful to the provided context.
+P008,What are the popular attractions in Anuradhapura District?,present,"[""north_central_province_knowledge"", ""05_visitor_arrival_trends""]","### Popular Attractions in Anuradhapura District
+
+Anuradhapura District is a major UNESCO World Heritage Site and pilgrimage destination in Sri Lanka, home to numerous historic, religious, and archaeological sites. The main attractions listed in the region include:
+
+* **Ruwanwelisaya Stupa**: One of Anuradhapura’s best-known Buddhist stupas and an important place of worship, marked by its prominent large white dome.
+* **Jaya Sri Maha Bodhi**: A highly revered sacred Bodhi tree central to Anuradhapura's religious significance that attracts pilgrims throughout the year.
+* **Jetavanaramaya Stupa**: A major ancient brick stupa located within the Anuradhapura archaeological area, serving as a key part of the city's monastic and architectural heritage.
+* **Abhayagiri Stupa**: A major stupa and monastery complex featuring extensive archaeological remains that showcase the scale of the ancient monastic religious centre.
+* **Isurumuniya Temple**: A rock-associated Buddhist temple set among rock formations, best known for its stone carvings and the celebrated *Isurumuniya Lovers* relief.
+* **Mihintale**: A hilltop religious and historical site near Anuradhapura strongly tied to the introduction and establishment of Buddhism in Sri Lanka. The complex features stairways, rock features, and religious monuments.
+* **Aukana Buddha Statue**: A celebrated standing Buddha image carved from rock, located within the wider Anuradhapura District and recognized for its scale and detailed sculptural craftsmanship.
+* **Kuttam Pokuna (Twin Ponds)**: Identified as one of the main architectural/attraction sites in the district.
+
+---
+
+### Sources
+
+* **north_central_province_knowledge.txt**
+  * **Chunk IDs:** DOC15_CHUNK1, DOC15_CHUNK2",100.0,100.0,90.0,0.0,100.0,"[""Ruwanwelisaya Stupa is a major Buddhist stupa and an important place of worship."", ""Jaya Sri Maha Bodhi is a highly revered sacred Bodhi tree."", ""Jetavanaramaya and Abhayagiri are major ancient Buddhist stupas and monastic heritage sites."", ""Isurumuniya Temple is known for its stone carvings and Isurumuniya Lovers relief."", ""Mihintale is associated with the introduction and establishment of Buddhism in Sri Lanka."", ""Other attractions include Aukana Buddha Statue and Kuttam Pokuna.""]",[],[]," structural and factual quality is excellent. The generated answer comprehensively covers all expected answer points, directly supported by the retrieved context documents, with zero unsupported claims or hallucinations."
+P010,What are the main attractions in Kurunegala District?,present,"[""05_visitor_arrival_trends"", ""north_western_province_knowledge""]","### Main Attractions in Kurunegala District
+
+Based on the provided context, the main tourist attractions in the Kurunegala District are:
+
+* **Yapahuwa Rock Fortress**: A historic rock fortress and former royal capital. It is especially recognized for its monumental stone staircase, decorative carvings, and architectural remains built on and around a large rock outcrop.
+* **Ridi Viharaya (Silver Temple)**: A historic Buddhist temple located near Ridigama. It is associated with a traditional account of silver discovered in the area that was used for the construction of Ruwanwelisaya. The complex includes rock-shelter and cave-related features, religious structures, and artistic elements from various periods.
+* **Athugala Rock**: A prominent rocky landmark overlooking Kurunegala town. It features a large Buddha statue near the summit and provides elevated views across the surrounding town and landscape.
+* **Panduwasnuwara Archaeological Site**: An archaeological area associated with an early historic and medieval centre. The site contains remains of ancient buildings, religious structures, foundations, and brickwork.
+* **Arankele Forest Monastery**: A forest monastery and archaeological site associated with the practices of forest-dwelling Buddhist monks. It features meditation paths, stone structures, and bathing facilities situated within a wooded setting.
+
+---
+
+### Sources
+* **Document Name:** `north_western_province_knowledge.txt`
+  * **Chunk IDs:** `DOC16_CHUNK1`, `DOC16_CHUNK2`, `DOC16_CHUNK3`",100.0,100.0,90.0,0.0,100.0,"[""Yapahuwa Rock Fortress is a historic rock fortress and former royal capital known for its monumental stone staircase and decorative carvings."", ""Ridi Viharaya is a historic Buddhist temple near Ridigama."", ""Athugala Rock is a prominent rocky landmark overlooking Kurunegala town, with a large Buddha statue near its summit."", ""Panduwasnuwara is an archaeological area associated with an early historic and medieval centre."", ""Arankele Forest Monastery is an archaeological forest monastery with meditation paths and stone structures.""]",[],[]," The generated answer perfectly addresses the question, covering all expected answer points accurately. All information provided is directly supported by the retrieved context without any hallucinations."

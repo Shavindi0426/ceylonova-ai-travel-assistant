@@ -1,0 +1,91 @@
+## 5. Destination Image Asset Mapping
+
+The following Ceylonova destination assets are AI-generated illustrations. They are intended as visual representations for the interface and must not be presented as authentic photographs or documentary evidence of exact site details.
+
+### North Western Province banner
+- `north-western-province-banner.png`
+- Suggested folder: `frontend/src/assets/destinations/north-western/`
+
+### Kurunegala District
+- `yapahuwa-rock-fortress.png`
+- `ridi-viharaya.png`
+- `athugala-rock.png`
+- `panduwasnuwara-archaeological-site.png`
+- `arankele-forest-monastery.png` (planned; create image if added to the collection)
+
+Suggested folder:
+`frontend/src/assets/destinations/north-western/kurunegala/`
+
+### Puttalam District
+- `wilpattu-national-park.png`
+- `kalpitiya-dutch-fort.png`
+- `munneswaram-temple.png`
+- `anawilundawa-wetland-sanctuary.png`
+- `kalpitiya-beach.png` (planned; create image if added to the collection)
+
+Suggested folder:
+`frontend/src/assets/destinations/north-western/puttalam/`
+
+## 6. Suggested RAG Evaluation Questions
+
+### Province-level
+1. Which two districts make up North Western Province?
+2. What types of tourism experiences are available in North Western Province?
+3. Which destinations in this document are archaeological or historical sites?
+4. Which destinations are associated with wildlife or wetland habitats?
+
+### Kurunegala
+5. What is Yapahuwa Rock Fortress known for?
+6. What is the historical and religious significance associated with Ridi Viharaya?
+7. What landmark is located on top of Athugala Rock?
+8. What types of remains can visitors see at Panduwasnuwara?
+9. What is the purpose and character of Arankele Forest Monastery?
+10. What visitor precautions should be followed at archaeological sites?
+
+### Puttalam
+11. What are the natural lakes in Wilpattu National Park called?
+12. Which wildlife may be found in Wilpattu National Park?
+13. What is the historical association of Kalpitiya Dutch Fort?
+14. Where is Munneswaram Temple located?
+15. What makes Anawilundawa Wetland Sanctuary important for nature observation?
+16. What coastal activities are associated with the Kalpitiya area?
+17. What responsible practices should visitors follow during dolphin- or whale-watching trips?
+18. Which destinations in this document are suitable for heritage-focused visits?
+19. Which destinations are suitable for wildlife or birdwatching experiences?
+20. Why should visitors verify current access and operating conditions before travelling?
+
+## 7. Answering Rules for the Tourism Assistant
+
+- Use retrieved source context as the primary basis for answers.
+- Clearly distinguish Kurunegala District from Puttalam District.
+- Do not invent admission prices, opening hours, park fees, wildlife sightings, boat schedules, water-sport availability, travel times or current access arrangements.
+- For national parks, emphasise responsible wildlife viewing and current park rules.
+- For wetlands, advise visitors not to disturb birds or damage habitats.
+- For beaches and marine activities, advise checking weather and sea conditions and using responsible operators.
+- For religious and archaeological sites, provide respectful visitor guidance.
+- Do not present AI-generated illustrations as actual photographs.
+- If requested information is absent from retrieved context, say that the available information does not specify it.
+
+## 8. Sources and Further Verification
+
+Use authoritative and current sources to verify operational details before providing travel advice. Useful starting points include:
+
+1. Department of Wildlife Conservation, Sri Lanka:
+   https://www.dwc.gov.lk/
+
+2. Central Cultural Fund, Sri Lanka:
+   https://ccf.gov.lk/
+
+3. Sri Lanka Tourism:
+   https://www.srilanka.travel/
+
+4. Sri Lanka Tourism Development Authority:
+   https://www.sltda.gov.lk/
+
+5. Ramsar Sites Information Service – Anawilundawa Wetland Sanctuary:
+   https://rsis.ramsar.org/
+
+6. UNESCO World Heritage Centre – Sri Lanka:
+   https://whc.unesco.org/en/statesparties/lk
+
+**Data quality note:** This document is a starting knowledge source for retrieval and chatbot testing. Verify current park access, opening hours, fees, marine activity availability, weather, road conditions and safety advisories from official or local sources at the time of travel.

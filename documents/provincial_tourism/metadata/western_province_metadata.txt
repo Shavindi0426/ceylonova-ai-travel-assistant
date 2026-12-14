@@ -1,0 +1,138 @@
+============================================================
+4. IMAGE ASSET PLAN
+============================================================
+
+Images are frontend assets and should remain separate from the text knowledge base. ChromaDB should store text chunks and useful metadata, not image files.
+
+Recommended folder structure:
+
+frontend/
+  src/
+    assets/
+      destinations/
+        western/
+          western-province-banner.png
+          colombo/
+          gampaha/
+          ai-illustrations/
+
+Recommended metadata fields in data/destination_images.json:
+- image_id
+- destination_id
+- destination_name
+- province
+- district
+- category
+- image_type: ai_illustration or real_photo
+- image_path
+- caption
+- alt_text
+- source
+- photographer
+- licence
+- attribution_required
+
+Image-use rules:
+- Clearly label AI-generated images as AI-generated representations.
+- Do not present generated images as documentary photographs of the real location.
+- For real photographs, record the source, photographer and licence.
+- Check reuse and attribution conditions before publishing real photographs.
+- Use a stable destination_id to connect each image with destination information in the frontend.
+
+============================================================
+5. SUGGESTED RAG EVALUATION QUESTIONS
+============================================================
+
+Province-level:
+1. Which districts are included in Western Province?
+2. What types of tourist experiences are available in Colombo and Gampaha?
+3. Which destinations in Western Province are suitable for nature and wetland experiences?
+4. Which places are associated with colonial history?
+5. Which religious heritage sites can visitors explore?
+
+Colombo District:
+6. What can visitors do at Galle Face Green?
+7. What are the main features of Gangaramaya Temple?
+8. Where is Seema Malakaya and what is its connection to Gangaramaya?
+9. Which museums and national heritage sites can visitors explore in Colombo?
+10. What places can be included in a Colombo city tour?
+
+Gampaha District:
+11. What are the main attractions in Negombo?
+12. What is Muthurajawela Wetland known for?
+13. What is the historical significance of Henarathgoda Botanic Gardens?
+14. Which religious heritage sites are listed in Gampaha District?
+15. What is the history and purpose of Hamilton Canal?
+16. Which nature destinations are listed around Negombo and Gampaha?
+
+============================================================
+6. RAG RETRIEVAL AND ANSWERING RULES
+============================================================
+
+- Identify whether a question refers to Western Province, Colombo District, Gampaha District, a town or a named attraction.
+- For province-level questions, clearly separate Colombo and Gampaha destinations.
+- Do not include Kalutara attractions in this focused document unless a later scope update adds that district.
+- Treat Negombo as part of Gampaha District for this document, following the SLTDA Gampaha District guide.
+- Distinguish a wetland or forest reserve's ecological description from confirmed public visitor access.
+- Do not invent ticket prices, opening hours, boat schedules, travel times or transport availability.
+- For temples and religious sites, remind visitors to respect local customs.
+- If information is missing from retrieved context, say so rather than guessing.
+- If sources disagree, report the discrepancy and identify the sources.
+- Match destination images using destination_id and image_path; do not infer image identity from a similar filename alone.
+
+============================================================
+7. OFFICIAL AND PRIMARY SOURCES
+============================================================
+
+[S1] Sri Lanka Tourism - Galle Face Green
+https://www.srilanka.travel/attractions/galle-face-green
+
+[S2] Sri Lanka Tourism - Buddhist Places / Gangaramaya Temple
+https://www.srilanka.travel/buddhist-places/attractions
+
+[S3] Sri Lanka Tourism - Seema Malakaya Meditation Centre
+https://www.srilanka.travel/index.php?attraction_id=204&route=attractions%2Fattraction
+
+[S4] Sri Lanka Tourism - Museums / National Museum information
+https://www.srilanka.travel/national-museum/
+
+[S5] Sri Lanka Tourism - Colombo Port and sites in Colombo
+https://www.srilanka.travel/ArrivebyaCruise/colombo-port.php
+
+[S6] Sri Lanka Tourism - Transport / Colombo City Drive
+https://www.srilanka.travel/transport/travel_blog/transport
+
+[S7] Sri Lanka Tourism - Cruise Flyer / Colombo visitor information
+https://www.srilanka.travel/ArrivebyaCruise/pdf/Cruise_Flyer.pdf
+
+[S8] Sri Lanka Tourism - Negombo
+https://www.srilanka.travel/attractions/negombo
+
+[S9] Sri Lanka Tourism Development Authority - Gampaha District Attractions Guide
+https://sltda.gov.lk/storage/common_media/gampaha-attractions386810803.pdf
+
+[S10] Sri Lanka Tourism - Pristine Sri Lanka
+https://www.srilanka.travel/what-to-do/pristine-sri-lanka
+
+[S11] Sri Lanka Tourism Development Authority - Gampaha District Guide, Hamilton Canal section
+https://sltda.gov.lk/storage/common_media/gampaha-attractions386810803.pdf
+
+[S12] Department of National Botanic Gardens - Henarathgoda Botanic Gardens
+https://en.botanicgardens.gov.lk/service/henarathgoda-botanic-gardens-gampaha/
+
+[S13] Sri Lanka Tourism Development Authority - Gampaha District Guide, Henarathgoda section
+https://sltda.gov.lk/storage/common_media/gampaha-attractions386810803.pdf
+
+[S14] Sri Lanka Tourism Development Authority - Gampaha District Guide, Kelaniya section
+https://sltda.gov.lk/storage/common_media/gampaha-attractions386810803.pdf
+
+[S15] Sri Lanka Tourism Development Authority - Gampaha District Guide, district overview
+https://sltda.gov.lk/storage/common_media/gampaha-attractions386810803.pdf
+
+[S16] Sri Lanka Tourism Development Authority - Gampaha District Attractions Map
+https://sltda.gov.lk/storage/common_media/gampaha-attractions386810803.pdf
+
+[S17] Sri Lanka Tourism Development Authority - Gampaha District Guide, Negombo section
+https://sltda.gov.lk/storage/common_media/gampaha-attractions386810803.pdf
+
+END OF DOCUMENT

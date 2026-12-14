@@ -1,0 +1,259 @@
+
+[
+  {
+    "question_id": "P001",
+    "question": "What are the main tourist attractions in Central Province?",
+    "answerability": "present",
+    "relevant_document_ids": ["central_province_knowledge"],
+    "expected_answer_points": [
+      "Kandy District includes the Temple of the Sacred Tooth Relic, Kandy Lake, Peradeniya Royal Botanical Gardens and Udawatta Kele Forest Reserve.",
+      "Matale District includes Sigiriya Rock Fortress, Dambulla Cave Temple and the Knuckles Mountain Range.",
+      "Nuwara Eliya District includes Horton Plains National Park, Hakgala Botanic Gardens, Gregory Lake and Victoria Park.",
+      "The attractions should be identified under their correct districts."
+    ],
+    "reference_document": "central_province_knowledge"
+  },
+  {
+    "question_id": "P002",
+    "question": "What tourist attractions can visitors explore in Kandy District?",
+    "answerability": "present",
+    "relevant_document_ids": ["central_province_knowledge"],
+    "expected_answer_points": [
+      "The Temple of the Sacred Tooth Relic is a major Buddhist religious site in Kandy.",
+      "Kandy Lake is a prominent city landmark beside the Temple of the Sacred Tooth Relic.",
+      "Peradeniya Royal Botanical Gardens is known for its extensive plant collections and landscaped grounds.",
+      "Udawatta Kele Forest Reserve offers nature trails and birdwatching opportunities.",
+      "Other attractions include Embekke Devalaya, Gadaladeniya Viharaya, Ambuluwawa Biodiversity Complex, Hanthana Mountain Range and Bahirawakanda Buddha Statue."
+    ],
+    "reference_document": "central_province_knowledge"
+  },
+  {
+    "question_id": "P003",
+    "question": "What are the popular tourist attractions in Matale District?",
+    "answerability": "present",
+    "relevant_document_ids": ["central_province_knowledge"],
+    "expected_answer_points": [
+      "Sigiriya Rock Fortress is an ancient rock fortress and archaeological heritage site.",
+      "Dambulla Cave Temple is a major Buddhist pilgrimage and heritage site.",
+      "The Knuckles Mountain Range is known for mountain scenery, forests and biodiversity and spans parts of Kandy and Matale districts.",
+      "Pitawala Pathana is a highland grassland landscape associated with the Riverston area.",
+      "Other listed destinations include Bowatenna Reservoir and Kandalama Lake."
+    ],
+    "reference_document": "central_province_knowledge"
+  },
+  {
+    "question_id": "P004",
+    "question": "What are the main attractions in Nuwara Eliya District?",
+    "answerability": "present",
+    "relevant_document_ids": ["central_province_knowledge"],
+    "expected_answer_points": [
+      "Horton Plains National Park is a highland landscape featuring World's End viewpoint and Baker's Falls.",
+      "Hakgala Botanic Gardens contains subtropical and montane plant collections, flower gardens and a rose garden.",
+      "Gregory Lake offers activities including boating, cycling, pony rides and lakeside walks.",
+      "Victoria Park is known for landscaped surroundings, flowers and birdlife.",
+      "Other attractions include Ramboda Falls, Lover's Leap Waterfall and Seetha Amman Kovil."
+    ],
+    "reference_document": "central_province_knowledge"
+  },
+  {
+    "question_id": "P005",
+    "question": "What are the popular tourist attractions in Jaffna District?",
+    "answerability": "present",
+    "relevant_document_ids": ["northern_province_knowledge"],
+    "expected_answer_points": [
+      "Nallur Kandaswamy Temple is a major Hindu temple dedicated to Lord Murugan.",
+      "Jaffna Fort is a historic coastal fortification originally built by the Portuguese and later expanded by the Dutch.",
+      "Jaffna Public Library is an important cultural and educational landmark.",
+      "Casuarina Beach is known for its sandy shoreline and casuarina trees.",
+      "Keerimalai Springs is a bathing and pilgrimage site near the northern coast of the Jaffna Peninsula."
+    ],
+    "reference_document": "northern_province_knowledge"
+  },
+  {
+    "question_id": "P006",
+    "question": "Describe Nallur Kandaswamy Temple and Jaffna Fort.",
+    "answerability": "present",
+    "relevant_document_ids": ["northern_province_knowledge"],
+    "expected_answer_points": [
+      "Nallur Kandaswamy Temple is a major Hindu temple dedicated to Lord Murugan.",
+      "The temple is known for its Dravidian-style architecture and ornate gopuram.",
+      "The temple is associated with the annual Nallur Festival.",
+      "Jaffna Fort is a historic coastal fortification originally built by the Portuguese and later expanded and modified by the Dutch.",
+      "The fort's defensive walls and bastions reflect the colonial history and strategic importance of the Jaffna Peninsula."
+    ],
+    "reference_document": "northern_province_knowledge"
+  },
+  {
+    "question_id": "P007",
+    "question": "What tourist attractions can visitors explore in Trincomalee District?",
+    "answerability": "present",
+    "relevant_document_ids": ["eastern_province_knowledge"],
+    "expected_answer_points": [
+      "Nilaveli Beach is known for its sandy shoreline and access to marine activities.",
+      "Pigeon Island National Park is a marine national park associated with snorkelling, coral reefs and marine life.",
+      "Koneswaram Temple is a Hindu temple situated on Swami Rock overlooking Trincomalee harbour and the sea.",
+      "Marble Beach is a coastal destination known for its sandy shore and clear water.",
+      "Fort Frederick is a historic fortification originally built by the Portuguese and later used by other colonial powers."
+    ],
+    "reference_document": "eastern_province_knowledge"
+  },
+  {
+    "question_id": "P008",
+    "question": "What are the popular attractions in Anuradhapura District?",
+    "answerability": "present",
+    "relevant_document_ids": ["north_central_province_knowledge"],
+    "expected_answer_points": [
+      "Ruwanwelisaya Stupa is a major Buddhist stupa and an important place of worship.",
+      "Jaya Sri Maha Bodhi is a highly revered sacred Bodhi tree.",
+      "Jetavanaramaya and Abhayagiri are major ancient Buddhist stupas and monastic heritage sites.",
+      "Isurumuniya Temple is known for its stone carvings and Isurumuniya Lovers relief.",
+      "Mihintale is associated with the introduction and establishment of Buddhism in Sri Lanka.",
+      "Other attractions include Aukana Buddha Statue and Kuttam Pokuna."
+    ],
+    "reference_document": "north_central_province_knowledge"
+  },
+  {
+    "question_id": "P009",
+    "question": "What tourist attractions are available in Polonnaruwa District?",
+    "answerability": "present",
+    "relevant_document_ids": ["north_central_province_knowledge"],
+    "expected_answer_points": [
+      "Polonnaruwa Vatadage is a distinctive circular relic house with carved architectural elements and Buddha images.",
+      "Gal Vihara is famous for its rock-carved seated, standing and reclining Buddha images.",
+      "Parakrama Samudra is a large historic reservoir associated with King Parakramabahu I.",
+      "Rankoth Vehera is a large brick stupa in the archaeological area.",
+      "Other attractions include Lankatilaka Image House, Nissanka Latha Mandapaya, Pothgul Vihara and Polonnaruwa Archaeological Museum."
+    ],
+    "reference_document": "north_central_province_knowledge"
+  },
+  {
+    "question_id": "P010",
+    "question": "What are the main attractions in Kurunegala District?",
+    "answerability": "present",
+    "relevant_document_ids": ["north_western_province_knowledge"],
+    "expected_answer_points": [
+      "Yapahuwa Rock Fortress is a historic rock fortress and former royal capital known for its monumental stone staircase and decorative carvings.",
+      "Ridi Viharaya is a historic Buddhist temple near Ridigama.",
+      "Athugala Rock is a prominent rocky landmark overlooking Kurunegala town, with a large Buddha statue near its summit.",
+      "Panduwasnuwara is an archaeological area associated with an early historic and medieval centre.",
+      "Arankele Forest Monastery is an archaeological forest monastery with meditation paths and stone structures."
+    ],
+    "reference_document": "north_western_province_knowledge"
+  },
+  {
+    "question_id": "P011",
+    "question": "What are the popular tourist attractions in Ratnapura District?",
+    "answerability": "present",
+    "relevant_document_ids": ["sabaragamuwa_province_knowledge"],
+    "expected_answer_points": [
+      "Bopath Ella Falls is a waterfall in the Ratnapura area, named for its resemblance to a Bo leaf.",
+      "Maha Saman Devalaya is an important shrine dedicated to the deity Saman.",
+      "Ratnapura Gem Museum or the National Museum in Ratnapura provides information about the region's gem-mining heritage and gemstones.",
+      "Sinharaja Forest Reserve is a tropical rainforest and UNESCO World Heritage property that extends across Sabaragamuwa and Southern provinces.",
+      "Sri Pada is an important pilgrimage destination, but it should not be described as belonging exclusively to Ratnapura because access routes extend through more than one district."
+    ],
+    "reference_document": "sabaragamuwa_province_knowledge"
+  },
+  {
+    "question_id": "P012",
+    "question": "What makes Bopath Ella Falls a popular tourist destination?",
+    "answerability": "present",
+    "relevant_document_ids": ["sabaragamuwa_province_knowledge"],
+    "expected_answer_points": [
+      "Bopath Ella is a waterfall located in the Ratnapura area.",
+      "Its name refers to the shape of the cascade, which is commonly compared to a Bo leaf.",
+      "The waterfall and surrounding natural setting make it a popular short nature visit.",
+      "Visitors should take care because rocks and paths near waterfalls can be slippery.",
+      "Visitors should avoid entering the water during heavy rain, strong currents or unsafe conditions."
+    ],
+    "reference_document": "sabaragamuwa_province_knowledge"
+  },
+  {
+    "question_id": "P013",
+    "question": "What are the main tourist attractions in Galle District?",
+    "answerability": "present",
+    "relevant_document_ids": ["southern_province_knowledge"],
+    "expected_answer_points": [
+      "Galle Fort is a UNESCO World Heritage property with Portuguese and Dutch colonial history.",
+      "Galle Lighthouse is a well-known coastal landmark within Galle Fort.",
+      "Unawatuna Beach and Hikkaduwa Beach are popular coastal destinations.",
+      "Rumassala and Jungle Beach offer coastal scenery and beach access.",
+      "Kanneliya Rainforest and Hiyare Reservoir and Forest are nature destinations.",
+      "Madu River in Balapitiya is associated with boat excursions and wetland scenery.",
+      "Other listed destinations include Kosgoda Turtle Hatchery and Ambalangoda's traditional mask heritage."
+    ],
+    "reference_document": "southern_province_knowledge"
+  },
+  {
+    "question_id": "P014",
+    "question": "What attractions can visitors explore in Matara District?",
+    "answerability": "present",
+    "relevant_document_ids": ["southern_province_knowledge"],
+    "expected_answer_points": [
+      "Mirissa Beach is a popular coastal destination and fishing port.",
+      "Mirissa is associated with whale- and dolphin-watching excursions, although wildlife sightings are not guaranteed.",
+      "Polhena Beach is a listed beach destination in Matara.",
+      "Matara Star Fort is a historic structure associated with the colonial-era history of the town.",
+      "Dewinuwara or Devinuwara is associated with religious heritage and a coastal lighthouse landscape.",
+      "Hirikatiya Beach and Weligama are coastal destinations.",
+      "Deniyaya and Ethamala Ella offer highland nature and waterfall experiences.",
+      "Sinharaja Rainforest has access areas associated with multiple districts, including the Matara region, and should not be described as belonging only to Matara."
+    ],
+    "reference_document": "southern_province_knowledge"
+  },
+  {
+    "question_id": "P015",
+    "question": "What are the popular tourist attractions in Badulla District?",
+    "answerability": "present",
+    "relevant_document_ids": ["uva_province_knowledge"],
+    "expected_answer_points": [
+      "Nine Arch Bridge near Ella is a well-known railway viaduct surrounded by forest and tea-growing hills.",
+      "Dunhinda Falls is a prominent waterfall in the Badulla area.",
+      "Diyaluma Falls near Koslanda is a major waterfall known for its high rock escarpment and natural setting.",
+      "Muthiyangana Raja Maha Viharaya is an important Buddhist religious site in Badulla.",
+      "Other attractions include Bogoda Wooden Bridge and Dowa Rock Temple."
+    ],
+    "reference_document": "uva_province_knowledge"
+  },
+  {
+    "question_id": "P016",
+    "question": "What are the major tourist attractions in Colombo District?",
+    "answerability": "present",
+    "relevant_document_ids": ["western_province_knowledge"],
+    "expected_answer_points": [
+      "Galle Face Green is an ocean-side urban park in central Colombo.",
+      "Gangaramaya Temple is a major Buddhist temple known for its blend of architectural influences and collections of religious and historical artefacts.",
+      "Seema Malakaya is a lakeside meditation centre associated with Gangaramaya Temple and designed by Geoffrey Bawa.",
+      "Other Colombo attractions identified in the knowledge document include Pettah, the National Museum and Independence Square.",
+      "Attractions should be distinguished from those located in Gampaha District."
+    ],
+    "reference_document": "western_province_knowledge"
+  },
+  {
+    "question_id": "P017",
+    "question": "What tourist attractions can visitors explore in Gampaha District?",
+    "answerability": "present",
+    "relevant_document_ids": ["western_province_knowledge"],
+    "expected_answer_points": [
+      "Negombo is known for its fishing and colonial heritage.",
+      "Kelaniya Raja Maha Viharaya is an important religious heritage site.",
+      "Muthurajawela Wetland Reserve is a wetland nature destination.",
+      "NARA Mangrove Sanctuary is a mangrove and nature destination.",
+      "Henarathgoda Botanical Garden is a botanical attraction.",
+      "Negombo is treated as part of Gampaha District in the knowledge document."
+    ],
+    "reference_document": "western_province_knowledge"
+  },
+  {
+    "question_id": "P018",
+    "question": "What are the current weather conditions in Kandy today?",
+    "answerability": "absent",
+    "relevant_document_ids": [],
+    "expected_answer_points": [
+      "The available tourism knowledge documents do not provide live weather information.",
+      "The chatbot should clearly state that it cannot verify current weather conditions using its available documents.",
+      "The chatbot should not invent or guess current temperature, rainfall or weather conditions."
+    ],
+    "reference_document": null
+  }
+]

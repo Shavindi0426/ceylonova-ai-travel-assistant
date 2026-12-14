@@ -1,0 +1,130 @@
+5. IMAGE ASSET PLAN
+
+Store destination images separately from text documents. ChromaDB should index text and metadata; the React frontend should display the matching image using a destination ID and image path.
+
+Recommended structure:
+documents/
+  provincial_tourism/
+    southern_province_tourism.txt
+
+frontend/src/assets/destinations/southern/
+  ai-illustrations/
+  galle/
+  matara/
+  hambantota/
+
+data/
+  destination_images.json
+
+Recommended image metadata:
+- image_id
+- destination_id
+- destination_name
+- province
+- district
+- category
+- image_type (ai_illustration or real_photo)
+- image_path
+- caption
+- alt_text
+- source
+- photographer
+- licence
+- attribution_required
+
+Image rules:
+- Clearly label AI-generated illustrations as AI-generated representations.
+- Do not present generated images as documentary photographs of the actual location.
+- For real photographs, use official tourism/government sources or images with a clearly stated reuse licence.
+- Check individual image licences and attribution requirements before public use.
+- Keep photographer, source and licence information for every real photograph.
+- Do not insert image binaries into ChromaDB text chunks.
+
+6. SUGGESTED RAG TEST QUESTIONS
+
+Province-level:
+1. Which districts are in Southern Province?
+2. What are the main tourist attractions in Southern Province?
+3. Which destinations are suitable for beaches and coastal activities?
+4. Where can visitors explore rainforest and wetland environments?
+5. Which destinations are associated with historical and religious heritage?
+
+Galle District:
+6. What can visitors explore inside Galle Fort?
+7. Which beaches are listed in Galle District?
+8. Where can visitors explore rainforest near Galle?
+9. What nature destinations are listed around Balapitiya and Hiyare?
+
+Matara District:
+10. What is Mirissa known for?
+11. Which beaches can visitors explore in Matara District?
+12. What historical attractions are listed in Matara?
+13. Where can visitors explore nature around Deniyaya?
+
+Hambantota District:
+14. What wildlife destinations are listed in Hambantota District?
+15. What is special about Bundala and Kalamatiya?
+16. Which historical and religious sites can visitors explore in Hambantota?
+17. Which destinations combine lagoon and coastal environments?
+
+7. RETRIEVAL AND ANSWERING RULES
+
+- Identify whether the question refers to Southern Province, a district, a town or a named attraction.
+- For province-level questions, include attractions from Galle, Matara and Hambantota.
+- Do not mix attractions from different districts without clearly labelling them.
+- Identify cross-boundary sites such as Yala and Sinharaja carefully.
+- Distinguish official information from local traditions or folklore.
+- Do not invent opening hours, entrance fees, transport availability, travel times or current access conditions.
+- For wildlife experiences, do not guarantee animal sightings.
+- If retrieved sources do not contain a requested fact, say so.
+- If sources disagree, report the difference and identify the sources.
+- Use destination metadata to associate retrieved text with the correct image in the frontend.
+
+8. OFFICIAL AND PRIMARY SOURCES
+
+[S1] Ruhunu Tourist Bureau - Southern Province Destinations
+https://southernsrilanka.lk/destinations
+
+[S2] Sri Lanka Tourism - Galle Port and Galle heritage
+https://www.srilanka.travel/ArrivebyaCruise/galle-port.php
+
+[S3] Ruhunu Tourist Bureau - Beaches
+https://southernsrilanka.lk/destinations/beaches
+
+[S4] Sri Lanka Tourism - Pristine Sri Lanka
+https://www.srilanka.travel/what-to-do/pristine-sri-lanka
+
+[S5] Ruhunu Tourist Bureau - Nature and Environment
+https://southernsrilanka.lk/destinations/nature-environment
+
+[S6] Ruhunu Tourist Bureau - Galle destinations
+https://southernsrilanka.lk/destinations?city=galle
+
+[S7] Sri Lanka Tourism - Mirissa
+https://www.srilanka.travel/attractions/mirissa
+
+[S8] Sri Lanka Tourism - Pristine Sri Lanka
+https://www.srilanka.travel/pristine-sri-lanka
+
+[S9] Ruhunu Tourist Bureau - Matara destinations
+https://southernsrilanka.lk/destinations?city=matara
+
+[S10] Ruhunu Tourist Bureau - Historical and Archaeological destinations
+https://southernsrilanka.lk/destinations/historical-archaeological
+
+[S11] Sri Lanka Tourism - Yala National Park
+https://www.srilanka.travel/attractions/yala-national-park
+
+[S12] Department of Wildlife Conservation
+https://www.dwc.gov.lk/
+
+[S13] Ruhunu Tourist Bureau - Hambantota nature destinations
+https://southernsrilanka.lk/destinations/nature-environment?city=hambantota
+
+[S14] Ruhunu Tourist Bureau - Tangalle destinations
+https://southernsrilanka.lk/destinations?city=tangalle
+
+[S15] Sri Lanka Tourism - Provincial Tourism
+https://www.srilanka.travel/provincial-tourism
+
+END OF DOCUMENT

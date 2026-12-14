@@ -1,0 +1,273 @@
+North Central Province Tourism Knowledge Document
+
+Sri Lanka – Anuradhapura District and Polonnaruwa District
+
+Purpose: Destination knowledge source for the Ceylonova Sri Lanka
+tourism assistant. This document covers Anuradhapura and Polonnaruwa
+districts.
+
+1. Province Overview
+
+North Central Province is known for Sri Lanka’s ancient capitals,
+Buddhist heritage, archaeological landscapes and historic irrigation
+reservoirs. Its two principal heritage destinations are Anuradhapura and
+Polonnaruwa. Both ancient cities are UNESCO World Heritage properties.
+
+Anuradhapura was an important political and religious capital for many
+centuries. Polonnaruwa later became the island’s second capital and is
+known for monumental ruins, religious buildings and stone sculpture. The
+region is also associated with dry-zone landscapes and large reservoirs.
+
+2. Anuradhapura District
+
+Destination Overview
+
+Anuradhapura is one of Sri Lanka’s most important ancient sacred cities.
+Its archaeological landscape includes monumental stupas, monasteries,
+sacred religious sites, stone sculptures, ponds and remains of historic
+urban infrastructure. It remains an active place of Buddhist worship as
+well as a major heritage destination. The Sacred City of Anuradhapura
+was inscribed on the UNESCO World Heritage List in 1982.
+
+Main Attractions
+
+Ruwanwelisaya Stupa
+One of Anuradhapura’s best-known Buddhist stupas and an important place
+of worship. Its large white dome makes it a prominent landmark in the
+sacred city.
+
+Jaya Sri Maha Bodhi
+A highly revered sacred Bodhi tree in Anuradhapura. It is central to the
+city’s religious significance and attracts pilgrims throughout the year.
+
+Jetavanaramaya Stupa
+A major ancient brick stupa within the Anuradhapura archaeological area
+and an important part of the city’s monastic and architectural heritage.
+
+Abhayagiri Stupa
+A major stupa and monastery complex associated with the ancient monastic
+history of Anuradhapura. The wider site contains archaeological remains
+illustrating the scale of this ancient religious centre.
+
+Isurumuniya Temple
+A rock-associated Buddhist temple known for its stone carvings and
+distinctive setting among rock formations. The site is particularly
+associated with the celebrated Isurumuniya Lovers relief.
+
+Mihintale
+A hilltop religious and historical site near Anuradhapura, strongly
+associated with the introduction and establishment of Buddhism in Sri
+Lanka. The complex includes religious monuments, rock features and
+stairways.
+
+Aukana Buddha Statue
+A celebrated standing Buddha image carved from rock. It is located in
+the wider Anuradhapura District and is recognised for its scale and
+sculptural craftsmanship.
+
+Kuttam Pokuna (Twin Ponds)
+An ancient pair of bathing ponds associated with the Abhayagiri monastic
+area. The two stone-lined pools and their steps demonstrate the
+water-management and architectural skills of the ancient period.
+
+Visitor Guidance
+
+-   Wear clothing that covers shoulders and knees when visiting
+    religious sites.
+-   Remove footwear where required and follow signs or instructions at
+    temples.
+-   Sites are spread across a wide area; plan transport between
+    locations.
+-   Carry drinking water and sun protection, especially during hot
+    periods.
+-   Be respectful when photography is restricted or worshippers are
+    present.
+-   Check current opening arrangements, access rules and ticket
+    requirements before travelling.
+
+3. Polonnaruwa District
+
+Destination Overview
+
+Polonnaruwa became Sri Lanka’s second capital after the decline of
+Anuradhapura as the island’s main capital. Its ancient city contains
+palace remains, religious monuments, stone sculptures and evidence of
+sophisticated urban planning and water management. The Ancient City of
+Polonnaruwa was inscribed on the UNESCO World Heritage List in 1982.
+
+Main Attractions
+
+Polonnaruwa Vatadage
+A distinctive circular relic house in the ancient city, known for its
+circular layout, stone steps, carved architectural elements and Buddha
+images.
+
+Gal Vihara
+Famous for its rock-carved Buddha images, including seated, standing and
+reclining figures. The sculptures are among the best-known examples of
+Sri Lankan stone carving.
+
+Parakrama Samudra
+A large historic reservoir associated with King Parakramabahu I. It
+illustrates the importance of irrigation engineering and water
+management in the dry-zone kingdom.
+
+Rankoth Vehera
+A large brick stupa in the Polonnaruwa archaeological area. Its
+monumental scale and traditional stupa form make it a major feature of
+the ancient city.
+
+Lankatilaka Image House
+A major religious structure in the archaeological complex. Its tall
+brick walls and standing Buddha image are distinctive features.
+
+Nissanka Latha Mandapaya
+A distinctive stone pavilion known for its unusual carved stone pillars
+and raised platform. It is an important example of the architectural
+variety found in the ancient city.
+
+Pothgul Vihara
+An archaeological complex associated with a monastery and a distinctive
+circular building. Its remains contribute to understanding religious and
+scholarly life in the ancient kingdom.
+
+Polonnaruwa Archaeological Museum
+Introduces visitors to the history and archaeology of the ancient city.
+Museum displays provide context for monuments, sculptures and artefacts
+found in the surrounding archaeological area. Check current opening
+times and visitor arrangements before visiting.
+
+Visitor Guidance
+
+-   The archaeological attractions are spread across a large area;
+    cycling, hired transport or a guided visit can help visitors move
+    between sites.
+-   Wear respectful clothing at religious monuments and follow footwear
+    instructions.
+-   Carry water, sun protection and suitable footwear for walking around
+    ruins.
+-   Do not climb on, touch or damage archaeological structures and
+    sculptures.
+-   Follow photography restrictions and site guidance.
+-   Check current opening hours, ticket arrangements and museum access
+    before travelling.
+
+4. Suggested Visit Planning
+
+Anuradhapura: A visit focused on the sacred city can include
+Ruwanwelisaya, Jaya Sri Maha Bodhi, Jetavanaramaya, Abhayagiri and
+Isurumuniya. Mihintale can be planned as a separate half-day or day
+visit depending on pace. Aukana is farther from the main sacred-city
+cluster and should be planned as a separate excursion.
+
+Polonnaruwa: A heritage visit can include the Vatadage, Gal Vihara,
+Rankoth Vehera, Lankatilaka Image House, Nissanka Latha Mandapaya and
+Pothgul Vihara. The Archaeological Museum can provide useful background
+before or after visiting the ruins. Parakrama Samudra can be included as
+a scenic stop.
+
+These are suggested groupings, not fixed itineraries. Actual travel time
+depends on starting point, transport, weather and time spent at each
+site.
+
+5. Destination Image Asset Mapping
+
+The following are AI-generated destination illustrations prepared for
+the Ceylonova collection. They are illustrative assets and must not be
+presented as authentic photographs or documentary evidence of exact site
+details.
+
+Anuradhapura image assets - ruwanwelisaya-stupa.png -
+jaya-sri-maha-bodhi.png - jetavanaramaya-stupa.png -
+abhayagiri-stupa.png - isurumuniya-temple.png - mihintale.png -
+aukana-buddha-statue.png - kuttam-pokuna-twin-ponds.png
+
+Folder: frontend/src/assets/destinations/north-central/anuradhapura/
+
+Polonnaruwa image assets - polonnaruwa-vatadage.png - gal-vihara.png -
+parakrama-samudra.png - rankoth-vehera.png -
+lankatilaka-image-house.png - nissanka-latha-mandapaya.png -
+pothgul-vihara.png - polonnaruwa-archaeological-museum.png
+
+Folder: frontend/src/assets/destinations/north-central/polonnaruwa/
+
+Province banner: north-central-province-banner.png
+Folder: frontend/src/assets/destinations/north-central/
+
+6. Suggested RAG Evaluation Questions
+
+Anuradhapura
+
+1.  What are the main historical and religious attractions in
+    Anuradhapura?
+2.  What is Jaya Sri Maha Bodhi, and why is it important?
+3.  Which attraction is famous for the Isurumuniya Lovers relief?
+4.  What can visitors see at Kuttam Pokuna?
+5.  What is Mihintale known for?
+6.  Which attraction in Anuradhapura District is famous for a standing
+    Buddha statue carved from rock?
+7.  What visitor etiquette should tourists follow at sacred sites in
+    Anuradhapura?
+
+Polonnaruwa
+
+8.  What are the main attractions in the ancient city of Polonnaruwa?
+9.  What makes Gal Vihara significant?
+10. What is Parakrama Samudra, and what does it demonstrate about
+    ancient Sri Lankan engineering?
+11. What are the distinctive features of Polonnaruwa Vatadage?
+12. What can visitors learn at the Polonnaruwa Archaeological Museum?
+13. Which monument is known for its unusual stone pillars?
+14. What practical advice should visitors follow when exploring the
+    Polonnaruwa archaeological area?
+
+Province-level questions
+
+15. Which two districts are covered in this North Central Province
+    document?
+16. Which two North Central Province heritage cities are UNESCO World
+    Heritage properties?
+17. How do Anuradhapura and Polonnaruwa differ in their historical
+    significance?
+18. Which attractions are associated with ancient reservoirs or water
+    management?
+
+7. Answering Rules for the Tourism Assistant
+
+-   Use retrieved source context as the primary basis for answers.
+-   Do not invent admission prices, opening hours, transport schedules,
+    travel times or current access conditions.
+-   If requested information is absent from retrieved context, say that
+    the available information does not specify it.
+-   Distinguish Anuradhapura District attractions from Polonnaruwa
+    District attractions.
+-   Do not imply AI-generated illustrations are actual photographs.
+-   Provide respectful visitor guidance without assuming every site has
+    identical rules.
+-   When recommending a route, clarify that it is a suggested grouping
+    and actual travel times should be checked.
+
+8. Sources and Further Verification
+
+The following sources support the high-level historical and destination
+overview. Attraction-level summaries are concise and should be checked
+against official site information before making detailed historical or
+operational claims.
+
+1.  UNESCO World Heritage Centre – Sacred City of Anuradhapura:
+    https://whc.unesco.org/en/list/200/
+2.  UNESCO World Heritage Centre – Ancient City of Polonnaruwa:
+    https://whc.unesco.org/en/list/201/
+3.  Sri Lanka Tourism – Anuradhapura:
+    https://www.srilanka.travel/places/anuradhapura
+4.  Sri Lanka Tourism – Polonnaruwa:
+    https://www.srilanka.travel/places/polonnaruwa
+5.  Sri Lanka Tourism – North Central Province overview:
+    https://www.srilanka.travel/top-provinces
+6.  Sri Lanka Tourism Development Authority – Tourist Attractions:
+    https://www.sltda.gov.lk/index.php/en/tourist-attractions
+
+Data quality note: This is a starting knowledge base for retrieval and
+chatbot testing. Confirm current opening hours, ticket prices, access
+restrictions, conservation closures and transport details from official
+sources at the time of travel.

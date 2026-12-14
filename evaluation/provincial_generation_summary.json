@@ -1,0 +1,14 @@
+{
+    "total_dataset_questions": 18,
+    "total_questions": 9,
+    "remaining_questions": 9,
+    "answerable_questions": 9,
+    "unanswerable_questions": 0,
+    "average_scores": {
+        "answer_correctness": 73.33,
+        "faithfulness": 100.0,
+        "context_relevance": 78.33,
+        "hallucination_risk": 0.0,
+        "answerability_handling": 92.22
+    }
+}

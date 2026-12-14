@@ -1,0 +1,104 @@
+## 5. Destination Image Asset Mapping
+
+The following Ceylonova destination assets are AI-generated illustrations. They are visual representations for the interface and must not be presented as authentic photographs or documentary evidence of exact site details.
+
+### Sabaragamuwa Province banner
+- `sabaragamuwa-province-banner.png`
+- Suggested folder: `frontend/src/assets/destinations/sabaragamuwa/`
+
+### Ratnapura District
+- `sri-pada-adams-peak.png`
+- `bopath-ella-falls.png`
+- `maha-saman-devalaya.png`
+- `ratnapura-gem-museum.png`
+- `sinharaja-forest-reserve.png`
+
+Suggested folder:
+`frontend/src/assets/destinations/sabaragamuwa/ratnapura/`
+
+### Kegalle District
+- `pinnawala-elephant-orphanage.png`
+- `kitulgala.png`
+- `belilena-cave.png`
+- `asupini-ella-falls.png`
+
+Suggested folder:
+`frontend/src/assets/destinations/sabaragamuwa/kegalle/`
+
+**Image accuracy note:** AI-generated images may contain invented architectural, wildlife or landscape details. Use them as interface illustrations only. For factual identification, use verified photographs and official sources.
+
+## 6. Suggested RAG Evaluation Questions
+
+### Province-level
+1. Which two districts make up Sabaragamuwa Province?
+2. What types of tourism experiences are available in Sabaragamuwa Province?
+3. Which destinations in this document are associated with religious heritage?
+4. Which destinations are associated with forests, waterfalls or outdoor adventure?
+
+### Ratnapura
+5. Why is Ratnapura associated with Sri Lanka's gem industry?
+6. What is the religious significance of Sri Pada?
+7. Why is Bopath Ella known by that name?
+8. Which deity is worshipped at Maha Saman Devalaya?
+9. What can visitors learn from a gem-related museum visit in Ratnapura?
+10. Why is Sinharaja Forest Reserve important for biodiversity?
+11. Does Sinharaja Forest Reserve lie entirely within Ratnapura District?
+12. What preparations should visitors make before climbing Sri Pada?
+
+### Kegalle
+13. When was Pinnawala Elephant Orphanage established, and what was its original purpose?
+14. Which department manages Pinnawala Elephant Orphanage?
+15. What adventure activity is Kitulgala particularly known for?
+16. Why is Belilena Cave important to the study of prehistoric Sri Lanka?
+17. Where is Asupini Ella located?
+18. What safety precautions should visitors follow during white-water rafting?
+19. What precautions should visitors take near waterfalls?
+20. Which visitor details should be checked through official sources before visiting Pinnawala?
+
+## 7. Answering Rules for the Tourism Assistant
+
+- Use retrieved source context as the primary basis for answers.
+- Clearly distinguish Ratnapura District from Kegalle District.
+- Do not describe Sri Pada as belonging exclusively to Ratnapura; clarify that access routes approach it from different areas.
+- Do not describe Sinharaja Forest Reserve as lying entirely within one district or province.
+- Do not invent ticket prices, opening hours, feeding or bathing schedules, rafting availability, permits, guide fees, travel times, road conditions or current access arrangements.
+- For Pinnawala, prioritise current information from the Department of National Zoological Gardens.
+- For Sinharaja, prioritise UNESCO and Forest Department information.
+- For rafting and waterfall visits, emphasise weather, water conditions and qualified local guidance.
+- For archaeological and religious sites, provide respectful visitor guidance and avoid unsupported historical claims.
+- Distinguish local folklore from verified historical facts.
+- Do not present AI-generated illustrations as actual photographs.
+- If requested information is absent from retrieved context, say that the available information does not specify it and recommend checking an appropriate official source.
+
+## 8. Sources and Further Verification
+
+The following sources were used as starting references for this document. Verify current visitor information with the relevant authority before providing operational advice.
+
+1. Sabaragamuwa Provincial Tourism – Places to Visit:
+   https://tourism.sg.gov.lk/place-to-visits/
+
+2. Sabaragamuwa Provincial Tourism – Pinnawala Elephant Orphanage:
+   https://tourism.sg.gov.lk/elephant-orphanage-at-pinnawala/
+
+3. Department of National Zoological Gardens – Pinnawala Elephant Orphanage:
+   https://nationalzoo.gov.lk/pinnawala-elephant-orphanage/
+
+4. Department of National Zoological Gardens – eTicket Reservation:
+   https://tickets.nationalzoo.gov.lk/
+
+5. UNESCO World Heritage Centre – Sinharaja Forest Reserve:
+   https://whc.unesco.org/en/list/405/
+
+6. UNESCO Man and the Biosphere Programme – Sinharaja:
+   https://www.unesco.org/en/mab/sinharaja
+
+7. Sabaragamuwa Provincial Tourism – Kitulgala:
+   https://tourism.sg.gov.lk/kithulgala/
+
+8. Sabaragamuwa Provincial Tourism – Belilena:
+   https://tourism.sg.gov.lk/kithulgala-belilena/
+
+9. Sabaragamuwa Provincial Tourism – Asupini Falls:
+   https://tourism.sg.gov.lk/
+
+**Data quality note:** This document is a starting knowledge source for retrieval and chatbot testing. Current visitor programmes, entry fees, permits, opening hours, road access, river levels, weather and safety advisories can change. Verify them with official or local authorities at the time of travel.

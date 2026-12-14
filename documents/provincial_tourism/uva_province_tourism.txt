@@ -1,0 +1,169 @@
+# Uva Province Tourism Knowledge Document
+## Sri Lanka – Destination Collection Focus: Badulla District
+
+**Purpose:** This document is a destination knowledge source for the Ceylonova Sri Lanka tourism assistant. The selected destination-image collection in this project focuses on Badulla District. Uva Province also includes Monaragala District; this document does not attempt to provide a complete destination guide to Monaragala.
+
+## 1. Province Overview
+
+Uva Province is located in south-eastern Sri Lanka and consists of two administrative districts: Badulla and Monaragala. Its landscapes include highland areas, tea-growing country, forests, waterfalls, valleys and dry-zone environments. The provincial capital is Badulla.
+
+Tourism experiences across Uva include nature and waterfall visits, highland walks, scenic railway journeys, tea-related experiences and religious or cultural heritage. Attractions are distributed across both districts, so a province-wide itinerary should check district locations and travel distances before combining stops.
+
+## 2. Badulla District – Destination Overview
+
+Badulla District is known for its hill-country scenery, tea plantations, waterfalls, railway landscapes and religious and historical sites. The selected Ceylonova destination collection covers six attractions: Nine Arch Bridge, Dunhinda Falls, Diyaluma Falls, Muthiyangana Raja Maha Viharaya, Bogoda Wooden Bridge and Dowa Rock Temple.
+
+### 2.1 Nine Arch Bridge – Ella
+
+Nine Arch Bridge is a well-known railway viaduct near Ella. The stone bridge is set within a green valley surrounded by forest and tea-growing hills. Visitors often visit viewpoints around the bridge to observe the structure and passing trains.
+
+Visitor guidance:
+- Use recognised paths and viewpoints to reach the bridge.
+- Check railway activity and remain clear of the tracks.
+- Do not stand on the tracks or attempt to board or approach moving trains.
+- Conditions can be slippery after rain; use care on footpaths.
+
+### 2.2 Dunhinda Falls – Badulla
+
+Dunhinda Falls is a prominent waterfall in the Badulla area. Water descends through a forested and rocky landscape, creating a misty setting around the waterfall. The destination is associated with a nature walk through a wooded area.
+
+Visitor guidance:
+- Wear suitable footwear for uneven paths.
+- Take care on wet and slippery sections.
+- Avoid climbing on rocks or entering unsafe water areas.
+- Follow local signs and any access instructions.
+
+### 2.3 Diyaluma Falls – Koslanda area
+
+Diyaluma Falls is a major waterfall in the Badulla District, near Koslanda. The waterfall descends over a high rock escarpment and is known for its dramatic open landscape. The upper waterfall area and natural pools attract visitors, but access conditions and safety can vary.
+
+Visitor guidance:
+- Use a knowledgeable local guide where appropriate for upper-falls routes.
+- Do not approach cliff edges or swim in unfamiliar pools.
+- Avoid visiting exposed rock areas during rain, strong wind or poor visibility.
+- Check current local safety advice and access conditions before setting out.
+
+### 2.4 Muthiyangana Raja Maha Viharaya – Badulla
+
+Muthiyangana Raja Maha Viharaya is an important Buddhist religious site in Badulla. It is a place of worship and part of the district's cultural and religious heritage. Visitors should respect the sacred setting and follow temple instructions.
+
+Visitor guidance:
+- Wear modest clothing that covers shoulders and knees.
+- Remove footwear where requested.
+- Keep noise low and avoid disturbing worshippers.
+- Follow photography restrictions and instructions from temple staff.
+
+### 2.5 Bogoda Wooden Bridge – Hali-Ela area
+
+Bogoda Wooden Bridge is a historic covered wooden bridge in the Badulla region. Its traditional timber construction and tiled roof make it a distinctive example of local heritage. The bridge is located in a green rural setting near a stream.
+
+Visitor guidance:
+- Treat the bridge as a heritage structure and avoid damaging or marking the timber.
+- Follow any local access restrictions.
+- Take care on the surrounding paths and streamside rocks.
+
+### 2.6 Dowa Rock Temple – Bandarawela
+
+Dowa Rock Temple is a Buddhist heritage site near Bandarawela. It is particularly known for an unfinished Buddha image carved into a rock face, as well as shrine-room paintings associated with the temple's history. It is a protected heritage site.
+
+Visitor guidance:
+- Wear modest clothing and follow temple etiquette.
+- Avoid touching or damaging paintings, carvings or rock surfaces.
+- Follow any photography restrictions and directions from temple staff.
+
+## 3. Other Badulla District Attractions for Future Expansion
+
+The following destinations are also identified in official Uva tourism information and may be considered for a later Ceylonova expansion:
+- Ravana Ella Falls / Ravana Falls – Ella area.
+- Little Adam's Peak – Ella.
+- Ella Rock – Ella.
+- Lipton's Seat – Haputale.
+- Bambarakanda Falls – Kalupahana area.
+- Mahiyangana Raja Maha Viharaya – Mahiyangana.
+- Uva Halpewatte Tea Factory – Ella area.
+- Namunukula Mountain – Badulla District.
+
+These are additional candidate destinations, not part of the current six-image collection. Confirm access, activity availability and safety guidance before recommending a visit.
+
+## 4. Suggested Visit Planning
+
+**Ella area:** Nine Arch Bridge, Little Adam's Peak, Ella Rock and Ravana Falls are associated with the Ella area. They can be considered when planning an Ella-based stay, but the best order depends on the visitor's fitness, weather, transport and available time.
+
+**Badulla town area:** Muthiyangana Raja Maha Viharaya and Dunhinda Falls can be considered as cultural and nature stops around Badulla.
+
+**Bandarawela area:** Dowa Rock Temple can be considered as a heritage stop near Bandarawela.
+
+**Koslanda / Haldummulla area:** Diyaluma Falls and other nearby waterfall or viewpoint destinations can be planned together only after checking local access and road conditions.
+
+**Bogoda area:** Bogoda Wooden Bridge can be planned as a separate rural heritage visit from Badulla or nearby towns.
+
+These are suggested geographic groupings, not fixed itineraries. Do not claim exact journey times or road conditions without current information.
+
+## 5. Destination Image Asset Mapping
+
+The following Ceylonova assets are AI-generated illustrations. They are intended as visual representations for the interface and must not be presented as authentic photographs or documentary evidence of exact site details.
+
+**Uva Province banner**
+- `uva-province-banner.png`
+- Suggested folder: `frontend/src/assets/destinations/uva/`
+
+**Badulla District destination images**
+- `nine-arch-bridge.png`
+- `dunhinda-falls.png`
+- `diyaluma-falls.png`
+- `muthiyangana-raja-maha-vihara.png`
+- `bogoda-wooden-bridge.png`
+- `dowa-rock-temple.png`
+
+Suggested folder:
+`frontend/src/assets/destinations/uva/badulla/`
+
+## 6. Suggested RAG Evaluation Questions
+
+1. Which two districts make up Uva Province?
+2. Which district is covered by the current Ceylonova Uva destination-image collection?
+3. What is Nine Arch Bridge, and where is it located?
+4. What natural setting surrounds Dunhinda Falls?
+5. Where is Diyaluma Falls located?
+6. What safety precautions should visitors take around Diyaluma Falls?
+7. What is the religious significance of Muthiyangana Raja Maha Viharaya?
+8. What makes Bogoda Wooden Bridge distinctive?
+9. What is Dowa Rock Temple known for?
+10. Which Uva attractions are associated with the Ella area?
+11. Which attractions in this document are waterfalls?
+12. Which destinations are cultural or religious heritage sites?
+13. Which additional Badulla District destinations could be added to the Ceylonova collection?
+14. Why should visitors check local access and safety conditions before visiting waterfalls?
+15. Are the destination illustrations actual photographs?
+
+## 7. Answering Rules for the Tourism Assistant
+
+- Use retrieved source context as the primary basis for answers.
+- Distinguish Uva Province as a whole from the current Badulla District-focused collection.
+- Do not imply that Monaragala District is covered in detail by this document.
+- Do not invent admission prices, opening hours, train schedules, travel times, guide fees or current access conditions.
+- For waterfalls, cliff areas and natural pools, prioritise safety and advise visitors to check current local guidance.
+- For temples, provide respectful visitor etiquette and avoid assuming all sites have identical rules.
+- Do not imply that AI-generated destination illustrations are actual photographs.
+- If requested information is not available in retrieved context, say that the available information does not specify it.
+
+## 8. Sources and Further Verification
+
+The following sources were used for the province and destination overview:
+
+1. Uva Provincial Council – Destinations in Uva:
+   https://up.gov.lk/new/excursions
+
+2. Uva Provincial Council – Official Uva website:
+   https://up.gov.lk/new/
+
+3. Visit Badulla – Badulla destination guide:
+   https://visitbadulla.lk/
+
+4. Sri Lanka Tourism – Dowa Rock Temple:
+   https://www.srilanka.travel/attractions/dowa-rock-temple
+
+5. Visit Uva – Badulla destination guide:
+   https://visituva.lk/zone/badulla
+
+**Data quality note:** This document is a starting knowledge source for retrieval and chatbot testing. Confirm current opening hours, ticket prices, train operations, road conditions, weather, access restrictions and safety advisories from official or local sources at the time of travel.

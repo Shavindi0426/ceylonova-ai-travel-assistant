@@ -1,0 +1,101 @@
+5. Destination Image Asset Mapping
+
+The following are AI-generated destination illustrations prepared for
+the Ceylonova collection. They are illustrative assets and must not be
+presented as authentic photographs or documentary evidence of exact site
+details.
+
+Anuradhapura image assets - ruwanwelisaya-stupa.png -
+jaya-sri-maha-bodhi.png - jetavanaramaya-stupa.png -
+abhayagiri-stupa.png - isurumuniya-temple.png - mihintale.png -
+aukana-buddha-statue.png - kuttam-pokuna-twin-ponds.png
+
+Folder: frontend/src/assets/destinations/north-central/anuradhapura/
+
+Polonnaruwa image assets - polonnaruwa-vatadage.png - gal-vihara.png -
+parakrama-samudra.png - rankoth-vehera.png -
+lankatilaka-image-house.png - nissanka-latha-mandapaya.png -
+pothgul-vihara.png - polonnaruwa-archaeological-museum.png
+
+Folder: frontend/src/assets/destinations/north-central/polonnaruwa/
+
+Province banner: north-central-province-banner.png
+Folder: frontend/src/assets/destinations/north-central/
+
+6. Suggested RAG Evaluation Questions
+
+Anuradhapura
+
+1.  What are the main historical and religious attractions in
+    Anuradhapura?
+2.  What is Jaya Sri Maha Bodhi, and why is it important?
+3.  Which attraction is famous for the Isurumuniya Lovers relief?
+4.  What can visitors see at Kuttam Pokuna?
+5.  What is Mihintale known for?
+6.  Which attraction in Anuradhapura District is famous for a standing
+    Buddha statue carved from rock?
+7.  What visitor etiquette should tourists follow at sacred sites in
+    Anuradhapura?
+
+Polonnaruwa
+
+8.  What are the main attractions in the ancient city of Polonnaruwa?
+9.  What makes Gal Vihara significant?
+10. What is Parakrama Samudra, and what does it demonstrate about
+    ancient Sri Lankan engineering?
+11. What are the distinctive features of Polonnaruwa Vatadage?
+12. What can visitors learn at the Polonnaruwa Archaeological Museum?
+13. Which monument is known for its unusual stone pillars?
+14. What practical advice should visitors follow when exploring the
+    Polonnaruwa archaeological area?
+
+Province-level questions
+
+15. Which two districts are covered in this North Central Province
+    document?
+16. Which two North Central Province heritage cities are UNESCO World
+    Heritage properties?
+17. How do Anuradhapura and Polonnaruwa differ in their historical
+    significance?
+18. Which attractions are associated with ancient reservoirs or water
+    management?
+
+7. Answering Rules for the Tourism Assistant
+
+-   Use retrieved source context as the primary basis for answers.
+-   Do not invent admission prices, opening hours, transport schedules,
+    travel times or current access conditions.
+-   If requested information is absent from retrieved context, say that
+    the available information does not specify it.
+-   Distinguish Anuradhapura District attractions from Polonnaruwa
+    District attractions.
+-   Do not imply AI-generated illustrations are actual photographs.
+-   Provide respectful visitor guidance without assuming every site has
+    identical rules.
+-   When recommending a route, clarify that it is a suggested grouping
+    and actual travel times should be checked.
+
+8. Sources and Further Verification
+
+The following sources support the high-level historical and destination
+overview. Attraction-level summaries are concise and should be checked
+against official site information before making detailed historical or
+operational claims.
+
+1.  UNESCO World Heritage Centre – Sacred City of Anuradhapura:
+    https://whc.unesco.org/en/list/200/
+2.  UNESCO World Heritage Centre – Ancient City of Polonnaruwa:
+    https://whc.unesco.org/en/list/201/
+3.  Sri Lanka Tourism – Anuradhapura:
+    https://www.srilanka.travel/places/anuradhapura
+4.  Sri Lanka Tourism – Polonnaruwa:
+    https://www.srilanka.travel/places/polonnaruwa
+5.  Sri Lanka Tourism – North Central Province overview:
+    https://www.srilanka.travel/top-provinces
+6.  Sri Lanka Tourism Development Authority – Tourist Attractions:
+    https://www.sltda.gov.lk/index.php/en/tourist-attractions
+
+Data quality note: This is a starting knowledge base for retrieval and
+chatbot testing. Confirm current opening hours, ticket prices, access
+restrictions, conservation closures and transport details from official
+sources at the time of travel.
