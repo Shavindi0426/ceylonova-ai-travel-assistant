@@ -8,6 +8,7 @@ from google import genai
 
 from .retriever import retrieve_documents
 
+
 # ==========================================
 # 1. CONFIGURATION
 # ==========================================
@@ -17,19 +18,21 @@ load_dotenv()
 api_key = os.getenv("GEMINI_API_KEY")
 
 if not api_key:
-    raise ValueError(
-        "GEMINI_API_KEY not found in .env file."
+    raise RuntimeError(
+        "GEMINI_API_KEY environment variable is not configured."
     )
 
-client = genai.Client(
-    api_key=api_key
-)
+client = genai.Client(api_key=api_key)
 
-MODEL_NAME = "gemini-3.5-flash"
+MODEL_NAME = os.getenv(
+    "GEMINI_MODEL",
+    "gemini-3.5-flash"
+)
 
 MAX_RETRIES = 3
 
 TOP_K = 5
+
 
 
 # ==========================================

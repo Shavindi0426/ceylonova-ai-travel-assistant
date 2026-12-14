@@ -21,3 +21,6 @@ PyJWT
 # Configuration and validation
 python-dotenv
 email-validator
+
+google-genai
+rank-bm25
