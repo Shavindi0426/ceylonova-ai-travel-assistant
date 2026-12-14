@@ -9,6 +9,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
 from .answer_generator import generate_answer
+from .database import Base, engine
+from . import models
 
 try:
     from .auth import router as auth_router
@@ -36,6 +38,15 @@ app = FastAPI(
 
 app.include_router(auth_router)
 app.include_router(chat_router)
+
+# ==========================================
+# DATABASE INITIALIZATION
+# ==========================================
+
+@app.on_event("startup")
+def create_database_tables():
+    Base.metadata.create_all(bind=engine)
+    print("Database tables created successfully!")
 
 
 # ==========================================

@@ -14,7 +14,9 @@ from rank_bm25 import BM25Okapi
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-CHROMA_DB_PATH = BASE_DIR / "vector_db"
+CHROMA_DB_PATH = Path(
+    os.getenv("CHROMA_DB_PATH", str(BASE_DIR / "vector_db"))
+)
 
 MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
 
