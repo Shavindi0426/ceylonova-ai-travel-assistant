@@ -2,6 +2,7 @@
 import csv
 from pathlib import Path
 from math import ceil
+import os
 
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
@@ -36,20 +37,29 @@ app = FastAPI(
 app.include_router(auth_router)
 app.include_router(chat_router)
 
+
 # ==========================================
-# 2. CONFIGURE CORS
+# CORS CONFIGURATION
 # ==========================================
+
+allowed_origins = [
+    "http://localhost:3000",
+    "http://localhost:5173",
+]
+
+frontend_url = os.getenv("FRONTEND_URL")
+
+if frontend_url:
+    allowed_origins.append(frontend_url.rstrip("/"))
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:3000",
-        "http://localhost:5173"
-    ],
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
 
 
 # ==========================================
