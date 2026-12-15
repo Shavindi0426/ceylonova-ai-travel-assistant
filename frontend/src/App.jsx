@@ -13,6 +13,7 @@ import cultureImage from "./assets/culture.jpg";
 import wildlifeImage from "./assets/wildlife.jpg";
 import travelImage from "./assets/travel.png";
 
+
 const API_BASE_URL =
   import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
 
@@ -698,7 +699,7 @@ const handleAuthSubmit = async ({
               <img
                 src="/ceylonova-icon.png"
                 alt="Ceylonova Logo"
-              />
+            />
             </div>
 
             <div>
